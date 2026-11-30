@@ -78,18 +78,31 @@ def collect_public(owner: str, token: str = ""):
             if not re.fullmatch(r"[A-Za-z0-9_.-]{1,100}", name):
                 raise ValueError("UNSAFE_REPOSITORY_NAME")
             prefix = "/repos/" + owner + "/" + name + "/contents/"
-            listing_contents = api_json(prefix, token)
+            try:
+                listing_contents = api_json(prefix, token)
+            except urllib.error.HTTPError as exc:
+                if exc.code not in (404, 409):
+                    raise
+                # Missing or empty root is unknown, never evidence of no license.
+                record = audit_public_repo(repo, [], None)
+                record.update(founder_record="UNREADABLE", license_status="ROOT_INVENTORY_UNAVAILABLE",
+                              inventory_http_status=exc.code)
+                records.append(record)
+                continue
             if not isinstance(listing_contents, list):
                 raise RuntimeError("UNEXPECTED_ROOT_CONTENTS: " + name)
             files = {entry["name"] for entry in listing_contents
                      if entry.get("type") == "file" and isinstance(entry.get("name"), str)}
             author_record = None
             if "AUTHORS.md" in files:
-                author_data = api_json(prefix + "AUTHORS.md", token)
+                try:
+                    author_data = api_json(prefix + "AUTHORS.md", token)
+                except urllib.error.HTTPError as exc:
+                    if exc.code not in (404, 409):
+                        raise
+                    author_data = {}
                 if author_data.get("encoding") == "base64" and isinstance(author_data.get("content"), str):
                     author_record = base64.b64decode(author_data["content"], validate=False).decode("utf-8")
-                else:
-                    raise RuntimeError("UNREADABLE_AUTHOR_RECORD: " + name)
             records.append(audit_public_repo(repo, listing_contents, author_record))
         if len(listing) < 100:
             break
@@ -103,6 +116,7 @@ def summarize(records):
             "founder_records_verified": sum(x["founder_record"] == "FOUNDER_DECLARED_CONTRIBUTIONS_PRESERVED" for x in records),
             "root_license_absent": sum(x["license_status"] == "NO_ROOT_LICENSE_GRANT" for x in records),
             "root_license_present_rights_unverified": sum(x["license_status"] == "ROOT_LICENSE_PRESENT_THIRD_PARTY_RIGHTS_UNVERIFIED" for x in records),
+            "root_inventory_unavailable": sum(x["license_status"] == "ROOT_INVENTORY_UNAVAILABLE" for x in records),
             "releases_authorized": 0,
             "private_repositories_included": False,
             "complete_copyright_clearance": False}
