@@ -1,5 +1,8 @@
 """Offline tests for read-only, fail-closed IP inventory classification."""
 import importlib.util
+import base64
+from unittest.mock import patch
+from urllib.error import HTTPError
 import pathlib
 import json
 import subprocess
@@ -106,6 +109,59 @@ class GuardTests(unittest.TestCase):
             with self.subTest(path=path), self.assertRaises(ValueError):
                 audit.api_json(path)
 
+
+OWNER = audit.OWNER
+INVENTORY_RECORD = f'{audit.FOUNDER} ({audit.SIGNATURE}). Git history and contributor rights remain preserved.'
+
+def inventory_repo(name, private=False, owner=OWNER):
+    return {'name': name, 'html_url': f'https://github.com/{owner}/{name}', 'private':private, 'fork':False, 'owner':{'login':owner}}
+
+def http_error(code):
+    return HTTPError('https://api.github.com/',code,'test fixture',None,None)
+
+class InventoryTests(unittest.TestCase):
+    def collect(self, bad_code, author=False):
+        def api(path, token=''):
+            if path.startswith('/users/'):
+                return [inventory_repo('bad'), inventory_repo('good'), inventory_repo('private',True), inventory_repo('foreign',owner='other')]
+            if '/bad/' in path and (not author or path.endswith('AUTHORS.md')):
+                raise http_error(bad_code)
+            if path.endswith('AUTHORS.md'):
+                return {'encoding':'base64','content':base64.b64encode(INVENTORY_RECORD.encode()).decode()}
+            if '/good/' in path or '/bad/' in path:
+                return [{'name':'AUTHORS.md','type':'file'}, {'name':'LICENSE','type':'file'}]
+            raise AssertionError('Scope violation')
+        with patch.object(audit,'api_json',side_effect=api):
+            return audit.collect_public(OWNER)
+    def test_missing_root_404(self):
+        bad, good = self.collect(404)
+        self.assertEqual(bad['license_status'],'ROOT_INVENTORY_UNAVAILABLE')
+        self.assertEqual(bad['founder_record'],'UNREADABLE')
+        self.assertFalse(bad['release_authorized'])
+        self.assertEqual(good['founder_record'],'FOUNDER_DECLARED_CONTRIBUTIONS_PRESERVED')
+        self.assertEqual(audit.summarize([bad,good])['root_inventory_unavailable'],1)
+    def test_empty_root_409(self):
+        bad, good = self.collect(409)
+        self.assertEqual(bad['inventory_http_status'],409)
+        self.assertEqual(len([bad,good]),2)
+    def test_author_race_404(self):
+        bad, good = self.collect(404,author=True)
+        self.assertEqual(bad['founder_record'],'UNREADABLE')
+        self.assertEqual(bad['license_status'],'ROOT_LICENSE_PRESENT_THIRD_PARTY_RIGHTS_UNVERIFIED')
+    def test_rate_limit_aborts(self):
+        for code in (401,403,429,500):
+            with self.subTest(code=code), self.assertRaises(HTTPError):
+                self.collect(code)
+    def test_missing_root_cli_fails_closed(self):
+        rows = self.collect(404)
+        import tempfile, pathlib, json, sys
+        with tempfile.TemporaryDirectory() as folder:
+            target=pathlib.Path(folder)/'report.json'
+            with patch.object(audit,'collect_public',return_value=rows), patch.object(sys,'argv',['audit','--out',str(target)]):
+                with self.assertRaises(SystemExit) as cm:
+                    audit.main()
+            self.assertEqual(cm.exception.code,2)
+            self.assertEqual(json.loads(target.read_text())['summary']['root_inventory_unavailable'],1)
 
 if __name__ == "__main__":
     unittest.main()
