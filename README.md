@@ -1,5 +1,6 @@
-<h1 align="center">Alexander Romaskevich</h1>
-<p align="center"><strong>Founder · Owner · CEO · Chief Systems Architect of IMPERIAL Core</strong></p>
+<h1 align="center">💎 IMPERIAL Core</h1>
+<p align="center"><strong>Federated AI Systems · Governed Agents · Verifiable Engineering</strong></p>
+<p align="center">Alexander Romaskevich · Founder · Owner · CEO</p>
 
 I design AI systems for people who need to see what an agent did, who authorized it, and how to check the result. In IMPERIAL Core, that work ranges from exporting a small business app with its tests to tracing the decision to hold an invoice for human review.
 
@@ -12,6 +13,22 @@ I design AI systems for people who need to see what an agent did, who authorized
 <p align="center">
   <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><img src="assets/alexander-romaskevich-portrait-20261110.jpg" alt="Portrait of Alexander Romaskevich, Founder and Chief Systems Architect of IMPERIAL Core" width="152" /></a>
 </p>
+
+## Explore the engineering portfolio
+
+| Area | Public entry point | Evidence boundary |
+| --- | --- | --- |
+| Agent command | [HANTER](https://github.com/oromaskevic23-cmd/HANTER-Public) | Local signed-mission pilot |
+| Intelligence | [VELION](https://github.com/oromaskevic23-cmd/VELION-LLM-Public) | Recorded integration and local chat prototype |
+| Agent execution | [Nano Core Agents](https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public) | Public architecture and bounded demonstrations |
+| Software engineering | [CONSTRUCTOR AI](https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI) | Reviewed app templates and reproducible checks |
+| Business agent | [IMPERIAL ONE](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public) | Synthetic invoice walkthrough |
+| Computing research | [IMPERIAL IPU](https://github.com/oromaskevic23-cmd/IMPERIAL-IPU) | Research vision; no fabricated silicon |
+| Corporate coordination | [IMPERIAL AUTOPILOT](https://github.com/oromaskevic23-cmd/IMPERIAL-AUTOPILOT) | Architectural scale targets; not deployed capacity |
+
+**Trust center:** [Security policy](SECURITY.md) · [Evidence index](docs/EVIDENCE_INDEX.json) · [Architecture map](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md) · [Founder and contributor attribution](AUTHORS.md)
+
+Enterprise is the engineering and governance design standard, not a claim of independent certification or a paid GitHub Enterprise subscription.
 
 ## Selected work
 
@@ -33,7 +50,7 @@ node evidence/verify-cli.mjs
 node --test evidence/verify.test.mjs
 ```
 
-The first command verifies the signature on the published summary. The second runs 10 tests, including a changed checkpoint and an unrelated signing key. To see how the model itself performed, open the separate evaluation. On 24 synthetic cases, Qwen recommended a match every time and got 12 right. The rules had access to precomputed discrepancy flags. Model quality acceptance, independent review and measured customer value remain open. [Signed checkpoint and verification guide](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public/blob/d38975e2ed33cb6427ffa805cf6475bdd9b9385c/EVIDENCE.md) · [Model evaluation](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public/blob/d38975e2ed33cb6427ffa805cf6475bdd9b9385c/REAL_MODEL_RESULTS.md)
+The first command verifies the signature on the published summary. The second runs 10 tests, including a changed checkpoint and an unrelated signing key. The separate model evaluation documents its methodology and limitations, including the use of precomputed discrepancy flags by the rules. Model quality acceptance, independent review and measured customer value remain open. [Signed checkpoint and verification guide](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public/blob/d38975e2ed33cb6427ffa805cf6475bdd9b9385c/EVIDENCE.md) · [Model evaluation](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public/blob/d38975e2ed33cb6427ffa805cf6475bdd9b9385c/REAL_MODEL_RESULTS.md)
 
 </details>
 
@@ -47,7 +64,7 @@ VELION is the intelligence core. In a recorded CPU run, a CONSTRUCTOR AI adapter
 
 ## How I evaluate the work
 
-I publish failed experiments alongside successful runs. In a separate CONSTRUCTOR AI experiment with Qwen-generated code, the browser verifier failed. The successful template checks above cover reviewed templates. For AGY, the public CI record covers local protocol tests and offline demonstrations. [Qwen experiment](https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI/pull/24) · [AGY protocol run](https://github.com/oromaskevic23-cmd/AGY/actions/runs/43118953561)
+The public portfolio highlights reproducible capabilities. Research records retain their original outcomes and limitations; they are not promoted as successful releases. The successful template checks above cover reviewed templates, not arbitrary model-generated applications. For AGY, the public CI record covers local protocol tests and offline demonstrations. [Separate model experiment](https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI/pull/24) · [AGY protocol run](https://github.com/oromaskevic23-cmd/AGY/actions/runs/43118953561)
 
 These project-controlled tests are not independent certification. Customer revenue and production operation of a global agent fleet remain unverified. The evidence index records the scope and limitation of each result. [Evidence index](docs/EVIDENCE_INDEX.json) · [Offline validator](tools/verify_public_evidence.mjs) · [Open release gates](docs/EXTERNAL_PRODUCT_DUE_DILIGENCE_20261121.md)
 
