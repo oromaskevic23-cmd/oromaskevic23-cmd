@@ -1,18 +1,20 @@
-<h1 align="center">💎 IMPERIAL Core</h1>
-<p align="center"><strong>Federated AI Systems · Governed Agents · Verifiable Engineering</strong></p>
-<p align="center">Alexander Romaskevich · Founder · Owner · CEO</p>
-
-I design AI systems for people who need to see what an agent did, who authorized it, and how to check the result. In IMPERIAL Core, that work ranges from exporting a small business app with its tests to tracing the decision to hold an invoice for human review.
+<h1 align="center">Alexander Romaskevich</h1>
+<p align="center"><strong>Founder · Owner · CEO · Chief Systems Architect of IMPERIAL Core</strong></p>
+<p align="center">Alexander Nikolaevich Romaskevich · RomaskevicH</p>
 
 <p align="center">
-  <a href="https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/constructor-ai/studio/studio.html"><strong>Open Template Studio</strong></a> ·
-  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/#walkthrough"><strong>Explore an invoice case</strong></a> ·
-  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/">Founder website</a>
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><img src="assets/alexander-romaskevich-portrait-20261110.jpg" alt="Portrait of Alexander Romaskevich, Founder and Chief Systems Architect of IMPERIAL Core" width="176" /></a>
 </p>
 
 <p align="center">
-  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><img src="assets/alexander-romaskevich-portrait-20261110.jpg" alt="Portrait of Alexander Romaskevich, Founder and Chief Systems Architect of IMPERIAL Core" width="152" /></a>
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><strong>Founder website</strong></a> ·
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/">Explore IMPERIAL Core</a> ·
+  <a href="AUTHORS.md">Founding attribution</a>
 </p>
+
+I founded **IMPERIAL Core** to build AI systems whose actions people can verify. I lead the design of its federated architecture, where teams delegate defined tasks to agents, authorized people retain control, and reviewers can trace each decision to its evidence.
+
+See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/constructor-ai/studio/studio.html) · [Explore an invoice exception](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/#walkthrough)
 
 ## Explore the engineering portfolio
 
@@ -64,7 +66,7 @@ VELION is the intelligence core. In a recorded CPU run, a CONSTRUCTOR AI adapter
 
 ## How I evaluate the work
 
-The public portfolio highlights reproducible capabilities. Research records retain their original outcomes and limitations; they are not promoted as successful releases. The successful template checks above cover reviewed templates, not arbitrary model-generated applications. For AGY, the public CI record covers local protocol tests and offline demonstrations. [Separate model experiment](https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI/pull/24) · [AGY protocol run](https://github.com/oromaskevic23-cmd/AGY/actions/runs/43118953561)
+The template checks above cover the reviewed templates. In a separate model experiment, the browser verifier failed to load Playwright before any acceptance checks ran. For AGY, the public CI record covers local protocol tests and offline demonstrations. [Model experiment record](https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI/pull/24#issuecomment-6822098606) · [AGY protocol run](https://github.com/oromaskevic23-cmd/AGY/actions/runs/43118953561)
 
 These project-controlled tests are not independent certification. Customer revenue and production operation of a global agent fleet remain unverified. The evidence index records the scope and limitation of each result. [Evidence index](docs/EVIDENCE_INDEX.json) · [Offline validator](tools/verify_public_evidence.mjs) · [Open release gates](docs/EXTERNAL_PRODUCT_DUE_DILIGENCE_20261121.md)
 
