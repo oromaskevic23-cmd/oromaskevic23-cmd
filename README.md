@@ -16,6 +16,12 @@ I founded **IMPERIAL Core** to build AI systems whose actions people can verify.
 
 See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/constructor-ai/studio/studio.html) · [Explore an invoice exception](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/#walkthrough)
 
+## What is IMPERIAL Core?
+
+**IMPERIAL Core** is an AI-native engineering ecosystem founded by Alexander Romaskevich, also known as RomaskevicH. Its public work focuses on federated AI orchestration, governed Nano Core Agents, software engineering, cybersecurity and verifiable execution. If you searched for “IMPERIAL Cor”, the technology project's correct name is IMPERIAL Core.
+
+[Official IMPERIAL Core GitHub profile](https://github.com/oromaskevic23-cmd) · [Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/)
+
 ## Explore the engineering portfolio
 
 | Area | Public entry point | Evidence boundary |
