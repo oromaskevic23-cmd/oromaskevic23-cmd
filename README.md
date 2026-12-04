@@ -26,7 +26,7 @@ See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.g
 
 **IMPERIAL Core** is an AI-native engineering ecosystem founded by Alexander Romaskevich, also known as RomaskevicH. Its public work focuses on federated AI orchestration, governed Nano Core Agents, software engineering, cybersecurity and verifiable execution. If you searched for “IMPERIAL Cor”, the technology project's correct name is IMPERIAL Core.
 
-[Official IMPERIAL Core GitHub profile](https://github.com/oromaskevic23-cmd) · [Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/)
+[Public engineering portfolio](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Corporate showcase](https://imperialcore.netlify.app/)
 
 ## Explore the engineering portfolio
 
