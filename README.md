@@ -16,6 +16,12 @@ I founded **IMPERIAL Core** to build AI systems whose actions people can verify.
 
 See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/constructor-ai/studio/studio.html) · [Explore an invoice exception](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/#walkthrough)
 
+## Who is Alexander Romaskevich?
+
+**Alexander Nikolaevich Romaskevich (RomaskevicH)** is the founder, owner and CEO of IMPERIAL Core and an AI systems architect. His public engineering portfolio documents HANTER, VELION, Nano Core Agents, CONSTRUCTOR AI, CYBER HAK, AI Passport and AGY. Project-controlled tests and public source code substantiate only the specific demonstrated capabilities; the full ecosystem remains a long-term development program.
+
+[Official founder website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/) · [Founder portrait](assets/alexander-romaskevich-portrait-20261110.jpg) · [Engineering evidence](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/) · [Public architecture and evidence index](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md)
+
 ## What is IMPERIAL Core?
 
 **IMPERIAL Core** is an AI-native engineering ecosystem founded by Alexander Romaskevich, also known as RomaskevicH. Its public work focuses on federated AI orchestration, governed Nano Core Agents, software engineering, cybersecurity and verifiable execution. If you searched for “IMPERIAL Cor”, the technology project's correct name is IMPERIAL Core.
