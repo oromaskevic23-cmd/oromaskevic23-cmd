@@ -65,6 +65,6 @@ def render_biography(lang):
   <p>{escape(t["ambition"])}</p>
   <h3>{escape(t["message_title"])}</h3>
   <blockquote><p>“{first}</p><p>{second}”</p></blockquote>
-  <p class="founder-signature"><strong>Alexander Romaskevich</strong><br>{escape(t["signature_role"])}<br>IMPERIAL Core</p>
+  <p class="founder-signature"><strong>RomaskevicH</strong><br>{escape(t["signature_role"])}<br>💎 IMPERIAL Core</p>
   <p class="founder-closing">{escape(t["closing"])}</p>
 </div>"""
