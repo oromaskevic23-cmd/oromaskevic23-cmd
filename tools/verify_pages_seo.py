@@ -270,7 +270,7 @@ PUBLIC_PROJECTS = {
     "VELION-LLM-Public", "CONSTRUCTOR-AI", "HANTER-Public",
     "Nano-Core-Agents-Public", "Legion-Public", "ORION-Public",
     "CYBER-HAK-Public", "IMPERIAL-Plugins", "IMPERIAL-n8n-Automation",
-    "SHPAIZMAN-ORCHESTRATOR", "Jem", "IMPERIAL-Venture-Factory",
+    "IMPERIAL-IPU", "Jem", "IMPERIAL-Venture-Factory",
     "Capital-Core-Public", "CRYPTO-IMPERIAL-Ecosystem-Public",
     "IMPERIUM", "N.D.B", "Lisa-", "IMPERIAL-AGI", "AGY",
     "Codex-Enterprise-IMPERIAL-Skills",

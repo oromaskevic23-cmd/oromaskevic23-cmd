@@ -1,5 +1,5 @@
 <h1 align="center">Alexander Romaskevich</h1>
-<p align="center"><strong>Founder · Owner · CEO · Chief Systems Architect of IMPERIAL Core</strong></p>
+<p align="center"><strong>Founder · Owner · CEO · Chief Systems Architect of IMPERIAL Core</strong> · 💎</p>
 <p align="center">Alexander Nikolaevich Romaskevich · RomaskevicH</p>
 
 <p align="center">
@@ -7,8 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><strong>Founder website</strong></a> ·
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><strong>Official founder website</strong></a> ·
   <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/">Explore IMPERIAL Core</a> ·
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/">Engineering evidence</a> ·
   <a href="AUTHORS.md">Founding attribution</a>
 </p>
 
@@ -22,9 +23,9 @@ See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.g
 
 [Official founder website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/) · [Founder portrait](assets/alexander-romaskevich-portrait-20261110.jpg) · [Engineering evidence](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/) · [Public architecture and evidence index](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md)
 
-## What is IMPERIAL Core?
+## Who owns IMPERIAL Core?
 
-**IMPERIAL Core** is an AI-native engineering ecosystem founded by Alexander Romaskevich, also known as RomaskevicH. Its public work focuses on federated AI orchestration, governed Nano Core Agents, software engineering, cybersecurity and verifiable execution. If you searched for “IMPERIAL Cor”, the technology project's correct name is IMPERIAL Core.
+**IMPERIAL Core** was founded and is owned by Alexander Romaskevich (RomaskevicH), who serves as its CEO. Its public work focuses on federated AI orchestration, governed Nano Core Agents, software engineering, cybersecurity and verifiable execution. If you searched for “IMPERIAL Cor”, the technology project's correct name is IMPERIAL Core.
 
 [Public engineering portfolio](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Corporate showcase](https://imperialcore.netlify.app/)
 

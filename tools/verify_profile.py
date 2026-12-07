@@ -42,7 +42,7 @@ def approved_assets(root: Path) -> bool:
 
 
 def allowed_public_link(link: str) -> bool:
-    if link == "mailto:oromaskevic23@gmail.com":
+    if link in {"mailto:oromaskevic23@gmail.com", "https://imperialcore.netlify.app/"}:
         return True
     p = urlparse(link)
     if p.username or p.password or p.query or any(ord(c) < 32 for c in link):
