@@ -11,9 +11,9 @@ from content import COPY, FEATURED, FEATURE_TEXT, LANGUAGES, MORE, MORE_TEXT, PO
 from founder import BIOGRAPHIES, ROLE, ROLE_RU, render_biography
 
 ROOT = Path(__file__).resolve().parents[2]
-PUBLICATION = ROOT / "imperial-core"
+PUBLICATION = ROOT / "imperial-core-preview"
 HOST = "https://oromaskevic23-cmd.github.io"
-SHOWCASE = "/oromaskevic23-cmd/imperial-core/"
+SHOWCASE = "/oromaskevic23-cmd/imperial-core-preview/"
 LEGACY_REFERENCE = "/Capital-Core-Public/reference/"
 ASSETS = LEGACY_REFERENCE + "assets/"
 SHOWCASE_ASSETS = SHOWCASE + "assets/"

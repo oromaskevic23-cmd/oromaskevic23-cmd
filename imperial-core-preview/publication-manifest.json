@@ -1,26 +1,30 @@
 {
-  "canonical_base": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/",
+  "canonical_base": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/",
   "pages": [
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/en-US/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/uk/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ru/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/de-CH/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/fr/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/es/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/pt/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ar/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ja/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/zh/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/it/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/pl/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/tr/",
-    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ko/"
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/ar/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/de-CH/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/en-US/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/es/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/fr/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/it/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/ja/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/ko/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/pl/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/pt/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/ru/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/tr/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/uk/",
+    "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/zh/"
   ],
   "files": [
     {
+      "path": "CLONE-NOTES.md",
+      "sha256": "c7894a0719e9fce9cb3bf6fe0f45fa54049b8156580034604d0b56d829fcda0d"
+    },
+    {
       "path": "ar/index.html",
-      "sha256": "7f8632e2393f5c08a334a29289b0ec27f047927bee586e2d95dff674131a5864"
+      "sha256": "3ba64aa83efc6b7510caa395d0229e55bd4a54f11a8bc085f181f47ea9a89307"
     },
     {
       "path": "assets/founder.css",
@@ -28,59 +32,175 @@
     },
     {
       "path": "de-CH/index.html",
-      "sha256": "1e6ed27be66f7ab5b72fd9f96e3700be66ed0113864eba9a3619ec477c83f60d"
+      "sha256": "d75174518a0b97eaafd00b82d5a82d761f58461e232b195778a9a6d2c5358f53"
     },
     {
       "path": "en-US/index.html",
-      "sha256": "42eeb974494d18ccc71d4efb9bc736118ad24077aa039fd707c4399f1149bb2d"
+      "sha256": "bf276fc06455960a174c431efcf6482a8e08e49d2ea74a5021d146cc309e42af"
     },
     {
       "path": "es/index.html",
-      "sha256": "15c4c5ec7767935ab1b8961b53822e31217c1a949364c8ad0c5e52dfdaf1074f"
+      "sha256": "919c106f410008a85d5ca6217fddac72df56dbdf0ccf846af822a65ab8e74b90"
     },
     {
       "path": "fr/index.html",
-      "sha256": "f30b936aeb07825c66e859c76edabb9d80b93c6145e2b23773322fad473fe875"
+      "sha256": "5883bf1028de9eeff690c950ed9616aa2a25b6e3080ec7843751911d52466cc4"
     },
     {
       "path": "index.html",
-      "sha256": "a4b454943e48a9bedec402cb404d9b2ed3ac39b2fb36484a2f00ee7cada6e3ff"
+      "sha256": "2a7f317e8df61d8d0bc8ac6f1c2ffda3d6f531004bdc9cae9f56b3cc45e91cb6"
     },
     {
       "path": "it/index.html",
-      "sha256": "09cd18d96508fba5f7a37dbed1f8775f6ec9a286842f7220e6fa0b1710602ec9"
+      "sha256": "4291b0c8b86cf39ec0207cbf0ecf15ef2d5740a14ba5beaadb036393e6446962"
     },
     {
       "path": "ja/index.html",
-      "sha256": "1d4013a0de4c78500b8a57c73a6bd62f4716cf5b7324a250fad0d108030f4edf"
+      "sha256": "f475f37dca7df133f2a2bc91b86551dba88f64831190aef96607606199de3ac1"
     },
     {
       "path": "ko/index.html",
-      "sha256": "ba08cc8a7a007fc9de191c4062ce274bb85b887c44db168d6bfe2dd52810fce9"
+      "sha256": "1a6db6a5665122ba904beb5bc3a1e7c2da21f5bab1443a4b7cd8145cccbe3563"
+    },
+    {
+      "path": "media/PROVENANCE.md",
+      "sha256": "390d90f578628044ad21b52b498559bc4acba2aacd7a3bbfcc4c89f38af85b38"
+    },
+    {
+      "path": "media/dubai/aerial-800.webp",
+      "sha256": "6cf9878ca83a7ab64fee7167206486c891253a6551538612a4ba207be40b4171"
+    },
+    {
+      "path": "media/dubai/aerial.webp",
+      "sha256": "88c6c63609f0427748042bc4e9f4fded7e449e3807eb07e3a0a8bedbd4206dde"
+    },
+    {
+      "path": "media/dubai/alexander-romaskevich.webp",
+      "sha256": "38224af86abe02943ffc82ba0e21b32e3fe3080533f255838360b140c94ef4a1"
+    },
+    {
+      "path": "media/dubai/atrium-800.webp",
+      "sha256": "7fbc65dddb11216ffa44f5ba8c2314f0c702bf14d3201c3ca1d440822dd796d8"
+    },
+    {
+      "path": "media/dubai/atrium.webp",
+      "sha256": "92fa01b9c5dd92bd9fb8b62dd1073af8202a823c8a4fa1947b43e53057fbbaf5"
+    },
+    {
+      "path": "media/dubai/intelligence-800.webp",
+      "sha256": "db8b4ab535a9fdb5ee6b4d98aa359fc710f4a980cf3ca240715ae535c1aed89a"
+    },
+    {
+      "path": "media/dubai/intelligence.webp",
+      "sha256": "aac5f9c232da31e3b822d19fc2f6e756bc564dae7c74b865c313c71b767dd2aa"
+    },
+    {
+      "path": "media/dubai/night-800.webp",
+      "sha256": "7ae5129f4a3e3180248beedbfd1e75e07f1e9f07afab9237605512cd27bdf248"
+    },
+    {
+      "path": "media/dubai/night.webp",
+      "sha256": "05f9481f30f0f6a9285ba5e2db278ed680cb6d8207273569fb58e4692a9225a4"
+    },
+    {
+      "path": "media/dubai/terrace-800.webp",
+      "sha256": "092eb822124db5e00fca21ec5a8683344c0f0329f22cac73b1f6d487d2136911"
+    },
+    {
+      "path": "media/dubai/terrace.webp",
+      "sha256": "af4a6275326a20bd3d1564e2fcebbf1b5cb6982c2c46f4a4e0f8da7186b16d16"
+    },
+    {
+      "path": "media/dubai/waterfront-800.webp",
+      "sha256": "55226a752f6c9cd2f136055ce4d5e5c8f0a61775ff7355935460d08ac7af0b31"
+    },
+    {
+      "path": "media/dubai/waterfront.webp",
+      "sha256": "fcdeb1a1f49cc8b382f44aea6ceb70d3a06422f50f28947f9491b6da5504a32f"
+    },
+    {
+      "path": "media/showcase/agy.webp",
+      "sha256": "97252f832db6687126d7e895a868bec3b4b42b9d781d36eef73437302fa60a0c"
+    },
+    {
+      "path": "media/showcase/ai-passport.webp",
+      "sha256": "7aa419820047edc09d8b9d57e89d245d9d6765c29eb96f4df3c962455efe9c8e"
+    },
+    {
+      "path": "media/showcase/architecture.webp",
+      "sha256": "8fdf3ccb5354a856a5e495609c2bf3053d68acdf1a36b0c6f75dbfb96536666b"
+    },
+    {
+      "path": "media/showcase/closing.webp",
+      "sha256": "fc90041278ea09c5df7b3b067686292708768b90ece2272ee48f6bd8215b1b35"
+    },
+    {
+      "path": "media/showcase/cyber-hak.webp",
+      "sha256": "37c92430f169e3cccd6c3f1ef8f406d127c053a0f6e14ba885ffff2904cc7762"
+    },
+    {
+      "path": "media/showcase/hanter.webp",
+      "sha256": "69080fb7c58cdc29bb93d6714ccc2f487a2f6e5912c2bf0b18c606b9cdd74a7d"
+    },
+    {
+      "path": "media/showcase/nano-core-agents.webp",
+      "sha256": "a4f41cd46d8b31a71da78851894237f90dda9a5e6d9c08bdfe2ee3c69d74cf84"
+    },
+    {
+      "path": "media/showcase/tokens/imperium.webp",
+      "sha256": "a46150d1446c909bd52099b95da9a7bdad2e5405c068a9f4d3c837175121034e"
+    },
+    {
+      "path": "media/showcase/tokens/ndb.webp",
+      "sha256": "5fc42e08508c820e3098680b6131a7a44751f21023ac3efd0a47c575bc6706d7"
+    },
+    {
+      "path": "media/showcase/tokens/nzt.webp",
+      "sha256": "7ab3b03f56a7748e95eaadda2e488075fe0b1002d3858af8b35128bf9b5be933"
+    },
+    {
+      "path": "media/showcase/velion.webp",
+      "sha256": "cd9f42f96666e3eeda4acd30c26581c4f0c26edeac8f6731870e176f13f725c5"
+    },
+    {
+      "path": "media/showcase-gem.svg",
+      "sha256": "6c18d2a6fd5bfd6f136df1471f7b6ae058a48883ff7aee127b37b16f0b776d7b"
+    },
+    {
+      "path": "media/showcase-icons.svg",
+      "sha256": "185eb1122a6194f8ec34f09ab78b871dc577f003859f2c426ecdb12e634fab38"
+    },
+    {
+      "path": "media/showcase.css",
+      "sha256": "7af478aa405719bafae112a32808a31dd94259412c5bd4ce6db97fdb5f425afd"
+    },
+    {
+      "path": "media/showcase.js",
+      "sha256": "2c0515a9b6d6f4bed23ad424d9b9dfdaa7fccc3c04009d7bf540ce4f825e87d4"
     },
     {
       "path": "pl/index.html",
-      "sha256": "8aa9621703b34d41fc0a5021cdd156d032263c2f7c7765a658d64d955b4059c0"
+      "sha256": "83b0b4617d9fc6f3ac4c31443b9e8bccb34e5eb6e9f5930588494bee45333d4b"
     },
     {
       "path": "pt/index.html",
-      "sha256": "98d201a2c3074488b2f5151fa41be5598cf0a9561e2921ecbab3baabc201ac3d"
+      "sha256": "7725a5c7e00a3abbb648c8c0039255cdf209539874db7be3aa5d9047f1740cc1"
     },
     {
       "path": "ru/index.html",
-      "sha256": "fe4fa3475d5e4c985d56f414022488cff3c47943409e60c8d74531e61f85b30f"
+      "sha256": "8e4cae2262e2c696689df0ead6bb0c780aab6082f1ece2f310acde422149eebc"
     },
     {
       "path": "tr/index.html",
-      "sha256": "f670c6f2e4391a5447cf08f68fdb409751fc470613b16820a013c72f85b2f53f"
+      "sha256": "61c507fa9eeb86dd5466b7d419d966a625acb008e968a094bac063f6673a6ab8"
     },
     {
       "path": "uk/index.html",
-      "sha256": "e3f87ce0e9d875d39f61d8844d7f9e48eff834f1d9e9e4d5927157565435f2a3"
+      "sha256": "46d1935e268c571a06aa97cabff704493f8dda59a9d9a51b833bf90a47dbeec1"
     },
     {
       "path": "zh/index.html",
-      "sha256": "893fb4ee514a8a9e5318a6ba3c4499ebce07ddf84c35fa3cc76710d6ac9e8c27"
+      "sha256": "9a704c2af85fcd1d1955456bfb7f382a13bad8b31cf6e457a67fde4df54af551"
     }
   ]
 }
