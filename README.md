@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/"><strong>Official IMPERIAL Core website</strong></a> ·
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/"><strong>Official IMPERIAL Core website</strong></a> ·
   <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/">Founder profile</a> ·
   <a href="https://huggingface.co/RomaskevicH">Hugging Face profile</a> ·
   <a href="https://huggingface.co/IMPERIAL-Core">IMPERIAL Core on Hugging Face</a> ·
@@ -30,7 +30,7 @@ See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.g
 
 **IMPERIAL Core** was founded and is owned by Alexander Romaskevich (RomaskevicH), who serves as its CEO. Its public work focuses on federated AI orchestration, governed Nano Core Agents, software engineering, cybersecurity and verifiable execution. If you searched for “IMPERIAL Cor”, the technology project's correct name is IMPERIAL Core.
 
-[Complete public engineering portfolio · 33 projects and references](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/) · [Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Additional corporate showcase](https://imperialcore.netlify.app/)
+[Complete public engineering portfolio · 33 projects and references](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/) · [Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Additional corporate showcase](https://imperialcore.netlify.app/)
 
 ## Explore the engineering portfolio
 
@@ -88,10 +88,10 @@ These project-controlled tests are not independent certification. Customer reven
 
 ## Inside IMPERIAL Core
 
-My design uses a **Federated Multi-Orchestrator Architecture**. HANTER coordinates missions. Each orchestrator manages its own organizations, professional teams and Nano Core Agents. The Architect retains the final veto through the Owner Kill Switch. [Explore IMPERIAL Core](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Architecture and evidence map](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md)
+My design uses a **Federated Multi-Orchestrator Architecture**. HANTER coordinates missions. Each orchestrator manages its own organizations, professional teams and Nano Core Agents. The Architect retains the final veto through the Owner Kill Switch. [Explore IMPERIAL Core](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Architecture and evidence map](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md)
 
 <p align="center">
-  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/"><img src="assets/imperial-core-dubai-luxury-profile-20261123.jpg" alt="Dubai concept artwork for the IMPERIAL Core ecosystem" width="320" /></a>
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/"><img src="assets/imperial-core-dubai-luxury-profile-20261123.jpg" alt="Dubai concept artwork for the IMPERIAL Core ecosystem" width="320" /></a>
 </p>
 
 <details>
