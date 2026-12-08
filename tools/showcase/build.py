@@ -21,6 +21,10 @@ DUBAI = ASSETS + "dubai/"
 ART = ASSETS + "showcase/"
 FOUNDER = HOST + "/oromaskevic23-cmd/"
 GIT = "https://github.com/oromaskevic23-cmd"
+HF_ORG = "https://huggingface.co/IMPERIAL-Core"
+HF_PERSON = "https://huggingface.co/RomaskevicH"
+TOKEN_SITES = {"NDB": FOUNDER + "ndb/", "IMPERIUM": FOUNDER + "imperium/"}
+PROFILE_LINKS = "<ul class=\"official-profile-links\"><li><a href=\"https://github.com/oromaskevic23-cmd\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\"><path d=\"M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.08c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1.01 1.72 2.64 1.22 3.28.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.01-.12-.28-.51-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.15 3.1-1.15.62 1.55.23 2.7.11 2.98.72.78 1.16 1.78 1.16 3.01 0 4.32-2.63 5.28-5.14 5.56.4.35.76 1.04.76 2.1v3.06c0 .3.21.65.78.54A11.25 11.25 0 0 0 12 .75Z\"/></svg><bdi>GitHub</bdi></a></li><li><a href=\"https://huggingface.co/IMPERIAL-Core\"><span class=\"hf-brand-icon\" aria-hidden=\"true\">🤗</span><bdi>Hugging Face</bdi></a></li></ul>"
 CONTEST = GIT + "/IMPERIAL-DUBAI-2027-Public"
 STUDIO = LEGACY_REFERENCE + "constructor-ai/studio/studio.html"
 LANDSCAPES = ("aerial", "waterfront", "atrium", "intelligence", "night")
@@ -82,10 +86,10 @@ def identity(lang, url, title, description):
             {"@type": "Organization", "@id": organization, "name": "IMPERIAL Core",
              "url": HOST + SHOWCASE, "founder": {"@id": person},
              "logo": FOUNDER + "assets/imperial-core-diamond-20261116.jpg",
-             "sameAs": ["https://imperialcore.netlify.app/"]},
+             "sameAs": ["https://imperialcore.netlify.app/", HF_ORG]},
             {"@type": "Person", "@id": person, "name": "Alexander Romaskevich", "alternateName": ALT_NAMES,
              "url": FOUNDER, "jobTitle": founder_role(lang),
-             "image": FOUNDER + "assets/alexander-romaskevich-portrait.jpeg", "sameAs": [GIT],
+             "image": FOUNDER + "assets/alexander-romaskevich-portrait.jpeg", "sameAs": [GIT, HF_PERSON],
              "affiliation": {"@id": organization},
              "subjectOf": {"@id": FOUNDER + "engineering/#page"}},
             {"@type": "WebSite", "@id": website, "name": "IMPERIAL Core", "url": HOST + SHOWCASE,
@@ -214,7 +218,7 @@ def render(lang):
 <h3>{escape(t[track + "Title"])}</h3><p>{escape(t[track + "Body"])}</p>
 {link(t["evidence"], href)}</article>""" for track, href in candidate_links.items())
     token_cards = "\n".join(
-        f'<li><a href="{GIT}/{repo}"><img src="{ART}tokens/{symbol.lower()}.webp" '
+        f'<li><a href="{TOKEN_SITES.get(symbol, GIT + "/" + repo)}"><img src="{ART}tokens/{symbol.lower()}.webp" '
         f'width="{width}" height="{height}" loading="lazy" decoding="async" alt="">'
         f'<span><strong>{symbol}</strong>{icon("arrow-up-right")}</span></a></li>'
         for symbol, repo, width, height in TOKENS
@@ -251,6 +255,7 @@ def render(lang):
 <link rel="icon" href="{ASSETS}showcase-gem.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{ASSETS}showcase.css?v=5">
 <link rel="stylesheet" href="{SHOWCASE_ASSETS}founder.css">
+<link rel="stylesheet" href="{SHOWCASE_ASSETS}profile-links.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IMPERIAL Core">
 <meta property="og:title" content="{escape(title)}">
@@ -284,6 +289,7 @@ def render(lang):
     <p>{t["intro"]}</p>
     <div class="actions">{link(COPY[lang]["explore"], "#official-projects", "btn btn-gold")}
     {link(COPY[lang]["evidence"], proof_link, "btn btn-outline")}</div>
+    {PROFILE_LINKS}
   </div>
 </section>
 <ul class="wrap principles" aria-label="{t["architecture"]}">{principle_items}</ul>
