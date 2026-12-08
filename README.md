@@ -10,6 +10,7 @@
   <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><strong>Official founder website</strong></a> ·
   <a href="https://huggingface.co/RomaskevicH">Hugging Face profile</a> ·
   <a href="https://huggingface.co/IMPERIAL-Core">IMPERIAL Core on Hugging Face</a> ·
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/">All public projects</a> ·
   <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/">Explore IMPERIAL Core</a> ·
   <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/">Engineering evidence</a> ·
   <a href="AUTHORS.md">Founding attribution</a>
@@ -29,7 +30,7 @@ See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.g
 
 **IMPERIAL Core** was founded and is owned by Alexander Romaskevich (RomaskevicH), who serves as its CEO. Its public work focuses on federated AI orchestration, governed Nano Core Agents, software engineering, cybersecurity and verifiable execution. If you searched for “IMPERIAL Cor”, the technology project's correct name is IMPERIAL Core.
 
-[Public engineering portfolio](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Corporate showcase](https://imperialcore.netlify.app/)
+[Complete public engineering portfolio · 33 projects and references](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/) · [Corporate showcase](https://imperialcore.netlify.app/)
 
 ## Explore the engineering portfolio
 
