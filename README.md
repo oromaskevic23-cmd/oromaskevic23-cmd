@@ -1,13 +1,15 @@
 <h1 align="center">Alexander Romaskevich</h1>
-<p align="center"><strong>Founder · Owner · CEO · Chief Systems Architect of IMPERIAL Core</strong> · 💎</p>
+<p align="center"><strong>Founder · Owner · CEO of IMPERIAL Core</strong> · 💎</p>
 <p align="center">Alexander Nikolaevich Romaskevich · RomaskevicH</p>
 
 <p align="center">
-  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><img src="assets/alexander-romaskevich-portrait-20261110.jpg" alt="Portrait of Alexander Romaskevich, Founder and Chief Systems Architect of IMPERIAL Core" width="176" /></a>
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><img src="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/assets/alexander-romaskevich-founder-portrait.jpg" alt="Portrait of Alexander Romaskevich, Founder and Owner of IMPERIAL Core" width="176" /></a>
 </p>
 
 <p align="center">
   <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><strong>Official founder website</strong></a> ·
+  <a href="https://huggingface.co/RomaskevicH">Hugging Face profile</a> ·
+  <a href="https://huggingface.co/IMPERIAL-Core">IMPERIAL Core on Hugging Face</a> ·
   <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/">Explore IMPERIAL Core</a> ·
   <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/">Engineering evidence</a> ·
   <a href="AUTHORS.md">Founding attribution</a>
@@ -21,7 +23,7 @@ See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.g
 
 **Alexander Nikolaevich Romaskevich (RomaskevicH)** is the founder, owner and CEO of IMPERIAL Core and an AI systems architect. His public engineering portfolio documents HANTER, VELION, Nano Core Agents, CONSTRUCTOR AI, CYBER HAK, AI Passport and AGY. Project-controlled tests and public source code substantiate only the specific demonstrated capabilities; the full ecosystem remains a long-term development program.
 
-[Official founder website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/) · [Founder portrait](assets/alexander-romaskevich-portrait-20261110.jpg) · [Engineering evidence](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/) · [Public architecture and evidence index](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md)
+[Official founder website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/) · [Founder portrait](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/assets/alexander-romaskevich-founder-portrait.jpg) · [Engineering evidence](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/) · [Public architecture and evidence index](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md)
 
 ## Who owns IMPERIAL Core?
 
