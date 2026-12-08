@@ -1,0 +1,701 @@
+{
+  "mode": "http-and-metadata, not Google indexing",
+  "audited": [
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"
+      ],
+      "language": "en"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/uk/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/uk/"
+      ],
+      "language": "uk"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ru/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ru/"
+      ],
+      "language": "ru"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/de/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/de/"
+      ],
+      "language": "de"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/fr/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/fr/"
+      ],
+      "language": "fr"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/es/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/es/"
+      ],
+      "language": "es"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/pt/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/pt/"
+      ],
+      "language": "pt"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ja/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ja/"
+      ],
+      "language": "ja"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/zh/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/zh/"
+      ],
+      "language": "zh"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ar/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ar/"
+      ],
+      "language": "ar"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/"
+      ],
+      "language": "en"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/"
+      ],
+      "language": "en"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/"
+      ],
+      "language": "en"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/en-US/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/en-US/"
+      ],
+      "language": "en-US"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/uk/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/uk/"
+      ],
+      "language": "uk"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ru/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ru/"
+      ],
+      "language": "ru"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/de-CH/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/de-CH/"
+      ],
+      "language": "de-CH"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/fr/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/fr/"
+      ],
+      "language": "fr"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/es/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/es/"
+      ],
+      "language": "es"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/pt/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/pt/"
+      ],
+      "language": "pt"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ar/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ar/"
+      ],
+      "language": "ar"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ja/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ja/"
+      ],
+      "language": "ja"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/zh/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/zh/"
+      ],
+      "language": "zh"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/it/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/it/"
+      ],
+      "language": "it"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/pl/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/pl/"
+      ],
+      "language": "pl"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/tr/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/tr/"
+      ],
+      "language": "tr"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ko/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ko/"
+      ],
+      "language": "ko"
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/",
+      "status": 200,
+      "kind": "site",
+      "canonical": [
+        "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/"
+      ],
+      "language": "en"
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/VELION-LLM-Public",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/HANTER-Public",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/Legion-Public",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/ORION-Public",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/CYBER-HAK-Public",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-Plugins",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-n8n-Automation",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-IPU",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/Jem",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-Venture-Factory",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/Capital-Core-Public",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/CRYPTO-IMPERIAL-Ecosystem-Public",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIUM",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/N.D.B",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/Lisa-",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-AGI",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/AGY",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/Codex-Enterprise-IMPERIAL-Skills",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-CRM-Autopilot",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-Skill",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/Supabase",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/GUARDIAN-CORE",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/APPROVAL-GATEWAY",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/AUDIT-LEDGER",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/ZERO-TRUST",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-AUTOPILOT",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-CORE-INVESTOR-RELATIONS",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-Core-US-HoldCo-Founder-Control-Blueprint",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/NZT-",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd/IMPERIAL-ART",
+      "status": 200,
+      "kind": "repos",
+      "canonical": null,
+      "language": null
+    },
+    {
+      "url": "https://huggingface.co/IMPERIAL-Core",
+      "status": 200,
+      "kind": "identity",
+      "canonical": [
+        "https://huggingface.co/IMPERIAL-Core"
+      ],
+      "language": ""
+    },
+    {
+      "url": "https://huggingface.co/RomaskevicH",
+      "status": 200,
+      "kind": "identity",
+      "canonical": [
+        "https://huggingface.co/RomaskevicH"
+      ],
+      "language": ""
+    },
+    {
+      "url": "https://github.com/oromaskevic23-cmd",
+      "status": 200,
+      "kind": "identity",
+      "canonical": [
+        "https://github.com/oromaskevic23-cmd"
+      ],
+      "language": "en"
+    }
+  ],
+  "internalLinks": [
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/constructor-ai/studio/studio.html",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/projects/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/ar/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/de-CH/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/es/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/fr/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/ja/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/pt/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/ru/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/uk/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/technical/zh/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/velion/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ar/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/de/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/evidence/checkpoint.json",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/evidence/checkpoint.sig.b64",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/evidence/public-key.pem",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/evidence.json",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/es/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/fr/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ar/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/de-CH/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/en-US/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/es/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/fr/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/it/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ja/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ko/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/pl/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/pt/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/ru/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/tr/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/uk/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/zh/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ja/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/pt/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/ru/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/uk/",
+      "status": 200
+    },
+    {
+      "url": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/zh/",
+      "status": 200
+    }
+  ]
+}
