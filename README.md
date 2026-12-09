@@ -22,6 +22,8 @@ See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.g
 
 ## Who is Alexander Romaskevich?
 
+**Official identity:** Alexander Nikolaevich Romaskevich, publicly known as RomaskevicH. Founder · Owner · CEO of IMPERIAL Core. [Official website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) and [public GitHub portfolio](https://github.com/oromaskevic23-cmd) are the project-controlled identity and engineering references.
+
 **Alexander Nikolaevich Romaskevich (RomaskevicH)** is the founder, owner and CEO of IMPERIAL Core and an AI systems architect. His public engineering portfolio documents HANTER, VELION, Nano Core Agents, CONSTRUCTOR AI, CYBER HAK, AI Passport and AGY. Project-controlled tests and public source code substantiate only the specific demonstrated capabilities; the full ecosystem remains a long-term development program.
 
 [Official founder website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/) · [Founder portrait](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/assets/alexander-romaskevich-founder-portrait.jpg) · [Engineering evidence](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/) · [Public architecture and evidence index](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md)
@@ -39,6 +41,7 @@ See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.g
 | Agent command | [HANTER](https://github.com/oromaskevic23-cmd/HANTER-Public) | Local signed-mission pilot |
 | Intelligence | [VELION](https://github.com/oromaskevic23-cmd/VELION-LLM-Public) | Recorded integration and local chat prototype |
 | Agent execution | [Nano Core Agents](https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public) | Public architecture and bounded demonstrations |
+| Defensive cybersecurity | [CYBER HAK](https://github.com/oromaskevic23-cmd/CYBER-HAK-Public) | Public defensive security architecture, reference code and bounded security tests; not production certification |
 | Software engineering | [CONSTRUCTOR AI](https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI) | Reviewed app templates and reproducible checks |
 | Business agent | [IMPERIAL ONE](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public) | Synthetic invoice walkthrough |
 | Computing research | [IMPERIAL IPU](https://github.com/oromaskevic23-cmd/IMPERIAL-IPU) | Research vision; no fabricated silicon |
