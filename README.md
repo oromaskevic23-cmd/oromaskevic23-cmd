@@ -40,7 +40,7 @@ See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.g
 | --- | --- | --- |
 | Agent command | [HANTER](https://github.com/oromaskevic23-cmd/HANTER-Public) | Local signed-mission pilot |
 | Intelligence | [VELION](https://github.com/oromaskevic23-cmd/VELION-LLM-Public) | Recorded integration and local chat prototype |
-| Agent execution | [Nano Core Agents](https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public) | Public architecture and bounded demonstrations |
+| Owner's internal team | [Nano Core Agents](https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public) | Public architecture and bounded demonstrations |
 | Defensive cybersecurity | [CYBER HAK](https://github.com/oromaskevic23-cmd/CYBER-HAK-Public) | Public defensive security architecture, reference code and bounded security tests; not production certification |
 | Software engineering | [CONSTRUCTOR AI](https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI) | Reviewed app templates and reproducible checks |
 | Business agent | [IMPERIAL ONE](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public) | Synthetic invoice walkthrough |
@@ -89,6 +89,14 @@ The template checks above cover the reviewed templates. In a separate model expe
 
 These project-controlled tests are not independent certification. Customer revenue and production operation of a global agent fleet remain unverified. The evidence index records the scope and limitation of each result. [Evidence index](docs/EVIDENCE_INDEX.json) · [Offline validator](tools/verify_public_evidence.mjs) · [Open release gates](docs/EXTERNAL_PRODUCT_DUE_DILIGENCE_20261121.md)
 
+## Canonical workforce boundary
+
+**Universal Nano Core Agents (NCA)** are the internal team of the Owner and IMPERIAL Core, responsible for developing, operating, governing and protecting the ecosystem.
+
+**LEGION** is a distinct commercial professional AI-agent workforce, designed to perform paid customer assignments and generate revenue for IMPERIAL Core. It is not the Owner's internal NCA team. Shared software does not imply shared identity, membership, access or authority.
+
+Both operate within the Federated Multi-Orchestrator Architecture, with AI Passport, Enterprise Skills, Zero Trust, Guardian Core, Approval Gateway, Audit Ledger, Owner STOP, Public/Private Boundary and CRYPTO IMPERIAL Ecosystem Boundary. Client work does not grant access to the internal team or private core. These are architectural responsibilities, not a claim of live workers, paying customers or verified revenue.
+
 ## Inside IMPERIAL Core
 
 My design uses a **Federated Multi-Orchestrator Architecture**. HANTER coordinates missions. Each orchestrator manages its own organizations, professional teams and Nano Core Agents. The Architect retains the final veto through the Owner Kill Switch. [Explore IMPERIAL Core](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Architecture and evidence map](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md)
@@ -105,7 +113,9 @@ My design uses a **Federated Multi-Orchestrator Architecture**. HANTER coordinat
 | Human sovereignty and final veto | ARCHITECT AUTHORITY · Owner Kill Switch |
 | Intelligence and collective reasoning | [VELION](https://github.com/oromaskevic23-cmd/VELION-LLM-Public) · [ORION](https://github.com/oromaskevic23-cmd/ORION-Public) |
 | Command and mission coordination | [HANTER](https://github.com/oromaskevic23-cmd/HANTER-Public) — AI Command Center |
-| Federated execution | Federated Multi-Orchestrator Architecture · Runtime Domains · [LEGION](https://github.com/oromaskevic23-cmd/Legion-Public) · [Nano Core Agents](https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public) |
+| Federated execution | Federated Multi-Orchestrator Architecture · Runtime Domains |
+| Owner's internal team | [Universal Nano Core Agents (NCA)](https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public) — internal development, operations and protection |
+| Commercial professional workforce | [LEGION](https://github.com/oromaskevic23-cmd/Legion-Public) — paid customer assignments and revenue generation (architectural mission) |
 | Identity and skills | AI Passport · [Enterprise Skills](https://github.com/oromaskevic23-cmd/IMPERIAL-Skill) · [Zero Trust](https://github.com/oromaskevic23-cmd/ZERO-TRUST) |
 | Policy and authorization | [Guardian Core](https://github.com/oromaskevic23-cmd/GUARDIAN-CORE) · [Approval Gateway](https://github.com/oromaskevic23-cmd/APPROVAL-GATEWAY) · IntentLock |
 | Security and verifiable evidence | [CYBER HAK](https://github.com/oromaskevic23-cmd/CYBER-HAK-Public) · [Audit Ledger](https://github.com/oromaskevic23-cmd/AUDIT-LEDGER) · ProofGraph |
