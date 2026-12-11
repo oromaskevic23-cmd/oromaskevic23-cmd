@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "name": "IMPERIAL Core",
+  "as_of": "2026-12-11",
+  "classification": "Public architecture discovery snapshot",
+  "architecture": "Federated Multi-Orchestrator Architecture",
+  "official_website": "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/",
+  "architecture_source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+  "evidence_index": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/EVIDENCE_INDEX.json",
+  "investor_relations": "https://github.com/oromaskevic23-cmd/IMPERIAL-CORE-INVESTOR-RELATIONS",
+  "founder": "Alexander Nikolaevich Romaskevich — Founder · Owner · CEO",
+  "unified_production_runtime_verified": false,
+  "independent_certification_verified": false,
+  "scope": "Selected public architectural components; not an exhaustive repository inventory or current runtime audit. Public documentation inspected 2026-12-11; historical CI statuses not independently rechecked.",
+  "boundaries": [
+    "AI Passport",
+    "Enterprise Skills",
+    "Guardian Core",
+    "Approval Gateway",
+    "Audit Ledger",
+    "Zero Trust",
+    "Owner STOP",
+    "Runtime Domain Isolation",
+    "Public/Private Boundary",
+    "CRYPTO IMPERIAL Ecosystem Boundary"
+  ],
+  "nodes": [
+    {
+      "id": "hanter",
+      "name": "HANTER",
+      "repository": "https://github.com/oromaskevic23-cmd/HANTER-Public",
+      "role": "AI Command Center; mission coordination",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/HANTER-Public/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "velion",
+      "name": "VELION",
+      "repository": "https://github.com/oromaskevic23-cmd/VELION-LLM-Public",
+      "role": "Intelligence architecture and model proposals",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/VELION-LLM-Public/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "orion",
+      "name": "ORION",
+      "repository": "https://github.com/oromaskevic23-cmd/ORION-Public",
+      "role": "Collective intelligence",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/ORION-Public/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "legion",
+      "name": "LEGION",
+      "repository": "https://github.com/oromaskevic23-cmd/Legion-Public",
+      "role": "Professional teams of agents",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/Legion-Public/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "nca",
+      "name": "Universal Nano Core Agents",
+      "repository": "https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public",
+      "role": "Scoped execution in organizational domains",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "constructor",
+      "name": "CONSTRUCTOR AI",
+      "repository": "https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI",
+      "role": "Software engineering and artifact generation",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "cyber",
+      "name": "CYBER HAK",
+      "repository": "https://github.com/oromaskevic23-cmd/CYBER-HAK-Public",
+      "role": "Defensive cybersecurity",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/CYBER-HAK-Public/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "zero",
+      "name": "Zero Trust",
+      "repository": "https://github.com/oromaskevic23-cmd/ZERO-TRUST",
+      "role": "Identity and AI Passport verification",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/ZERO-TRUST/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "guardian",
+      "name": "Guardian Core",
+      "repository": "https://github.com/oromaskevic23-cmd/GUARDIAN-CORE",
+      "role": "Policy and risk decisions",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/GUARDIAN-CORE/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "approval",
+      "name": "Approval Gateway",
+      "repository": "https://github.com/oromaskevic23-cmd/APPROVAL-GATEWAY",
+      "role": "Scoped authorization",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/APPROVAL-GATEWAY/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "audit",
+      "name": "Audit Ledger",
+      "repository": "https://github.com/oromaskevic23-cmd/AUDIT-LEDGER",
+      "role": "Execution evidence and accountability",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/AUDIT-LEDGER/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "autopilot",
+      "name": "IMPERIAL AUTOPILOT",
+      "repository": "https://github.com/oromaskevic23-cmd/IMPERIAL-AUTOPILOT",
+      "role": "Corporate strategic coordination",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/IMPERIAL-AUTOPILOT/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "cloud",
+      "name": "IMPERIAL CORE CLOUD",
+      "repository": "https://github.com/oromaskevic23-cmd/IMPERIAL-CORE-CLOUD-PUBLIC",
+      "role": "Federated infrastructure initiative",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/IMPERIAL-CORE-CLOUD-PUBLIC/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "ipu",
+      "name": "IMPERIAL IPU",
+      "repository": "https://github.com/oromaskevic23-cmd/IMPERIAL-IPU",
+      "role": "Computing architecture research",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/IMPERIAL-IPU/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "capital",
+      "name": "Capital Core",
+      "repository": "https://github.com/oromaskevic23-cmd/Capital-Core-Public",
+      "role": "Real estate and financial domain initiative",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/Capital-Core-Public/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "agy",
+      "name": "AGY",
+      "repository": "https://github.com/oromaskevic23-cmd/AGY",
+      "role": "Agent blockchain research",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/AGY/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "crypto",
+      "name": "CRYPTO IMPERIAL Ecosystem",
+      "repository": "https://github.com/oromaskevic23-cmd/CRYPTO-IMPERIAL-Ecosystem-Public",
+      "role": "Separate digital asset research boundary",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/CRYPTO-IMPERIAL-Ecosystem-Public/blob/main/README.md",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "federation",
+      "name": "Federated Orchestrators",
+      "role": "Independent scoped organizational orchestrators; no single global execution authority",
+      "source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+      "evidence_class": "architecture_target",
+      "production_verified": false,
+      "independently_verified": false
+    },
+    {
+      "id": "authority",
+      "name": "Architect / Owner",
+      "role": "Final architectural decision and human veto",
+      "source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+      "evidence_class": "architecture_target",
+      "production_verified": false,
+      "independently_verified": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "authority",
+      "to": "hanter",
+      "relationship": "mission authority",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+      "limitation": "Design relationship; operational integration not established by this record."
+    },
+    {
+      "from": "velion",
+      "to": "hanter",
+      "relationship": "intelligence support",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+      "limitation": "Design relationship; operational integration not established by this record."
+    },
+    {
+      "from": "orion",
+      "to": "hanter",
+      "relationship": "collective intelligence support",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+      "limitation": "Design relationship; operational integration not established by this record."
+    },
+    {
+      "from": "hanter",
+      "to": "federation",
+      "relationship": "mission coordination",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+      "limitation": "Design relationship; operational integration not established by this record."
+    },
+    {
+      "from": "federation",
+      "to": "nca",
+      "relationship": "scoped delegation",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+      "limitation": "Design relationship; operational integration not established by this record."
+    },
+    {
+      "from": "legion",
+      "to": "nca",
+      "relationship": "team assembly",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+      "limitation": "Design relationship; operational integration not established by this record."
+    },
+    {
+      "from": "nca",
+      "to": "zero",
+      "relationship": "identity and scoped capability",
+      "evidence_class": "architecture_target",
+      "source": "https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/UNIFIED_ECOSYSTEM_EVIDENCE.md",
+      "limitation": "Design relationship; operational integration not established by this record."
+    },
+    {
+      "from": "velion",
+      "to": "constructor",
+      "relationship": "bounded model-to-engineering adapter",
+      "evidence_class": "github_actions_job_success",
+      "source": "https://github.com/oromaskevic23-cmd/VELION-LLM-Public/actions/runs/40683989519",
+      "limitation": "Historical developer-controlled CI observation recorded in the 19 November evidence index; not re-run 11 December. No persistent endpoint."
+    },
+    {
+      "from": "zero",
+      "to": "guardian",
+      "relationship": "local identity-to-policy composition",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/AUDIT-LEDGER/blob/main/README.md",
+      "limitation": "Documented laboratory composition, not production enforcement."
+    },
+    {
+      "from": "guardian",
+      "to": "approval",
+      "relationship": "local policy-to-approval composition",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/AUDIT-LEDGER/blob/main/README.md",
+      "limitation": "Documented laboratory composition, not production enforcement."
+    },
+    {
+      "from": "approval",
+      "to": "audit",
+      "relationship": "local authorization-to-evidence composition",
+      "evidence_class": "documented_local_reference",
+      "source": "https://github.com/oromaskevic23-cmd/AUDIT-LEDGER/blob/main/README.md",
+      "limitation": "Documented laboratory composition, not independent audit."
+    }
+  ],
+  "reviewer_guidance": "Follow primary sources and check each claim independently. Repository existence, graph consistency and historical CI do not establish deployment, market adoption, revenue or ecosystem-wide integration."
+}
