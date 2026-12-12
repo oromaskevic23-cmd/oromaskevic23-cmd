@@ -158,7 +158,7 @@ Dubai 2027 concept artwork. [Explore the invoice project](https://oromaskevic23-
 <details>
 <summary><strong>Founder biography and statement</strong></summary>
 
-Alexander Romaskevich is the creator and chief architect of IMPERIAL Core, an ambitious AI-native ecosystem designed around federated intelligence, autonomous agents, enterprise security, and verifiable execution.
+Alexander Romaskevich is the Founder, Owner and CEO of IMPERIAL Core, an ambitious AI-native ecosystem designed around federated intelligence, autonomous agents, enterprise security, and verifiable execution.
 
 His engineering philosophy is built on three principles:
 
