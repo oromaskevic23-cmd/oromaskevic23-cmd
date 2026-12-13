@@ -2,14 +2,17 @@ from pathlib import Path
 import os
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 root=Path('public')
-origin=os.environ.get('RENDER_EXTERNAL_URL','').rstrip('/')
+origin=(os.environ.get('URL') or os.environ.get('RENDER_EXTERNAL_URL') or '').rstrip('/')
+production=os.environ.get('CONTEXT','production')=='production'
 if not origin.startswith('https://'): raise SystemExit('Missing valid RENDER_EXTERNAL_URL')
 for p in root.rglob('*.html'):
-    p.write_text(p.read_text().replace('__STETFORD_ORIGIN__',origin),encoding='utf-8')
+    html=p.read_text(encoding='utf-8').replace('__STETFORD_ORIGIN__',origin).replace(' undefined"','"')
+    if production: html=html.replace('noindex, nofollow','index, follow')
+    p.write_text(html,encoding='utf-8')
 codes=["en","ru","uk","de","fr","es","ar","zh","ja","pt","it","ko","hi","tr","pl"]
 urls=[origin+('/' if c=='en' else '/'+c+'/') for c in codes]
 (root/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>',encoding='utf-8')
-(root/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n')
+(root/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n' if production else 'User-agent: *\nDisallow: /\n',encoding='utf-8')
 # Social card: original approved hero art and existing silver S mark.
 bg=ImageOps.fit(Image.open(root/'assets/scene-1.webp').convert('RGB'),(1200,630))
 bg=Image.blend(bg,Image.new('RGB',bg.size,'#071525'),.78)
