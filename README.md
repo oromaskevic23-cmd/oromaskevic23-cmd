@@ -24,7 +24,7 @@ See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.g
 
 Alexander Romaskevich advocates AI safety and responsible AI through IMPERIAL Core's documented design principles, including human authority, bounded agent permissions and verifiable execution. IMPERIAL Core is a comprehensive AI-native ecosystem at the architectural level, with bounded laboratory prototypes and pilots; full production operation and independent certification remain unverified.
 
-[AI Safety Manifesto and Governance Evidence](docs/AI_SAFETY_MANIFESTO.md) · [Responsible disclosure](SECURITY.md)
+[AI Safety Manifesto and Governance Evidence](docs/AI_SAFETY_MANIFESTO.md) · [AI Safety Validation Protocol](docs/AI_SAFETY_VALIDATION_PROTOCOL.md) · [Responsible disclosure](SECURITY.md)
 
 ## Who is Alexander Romaskevich?
 
