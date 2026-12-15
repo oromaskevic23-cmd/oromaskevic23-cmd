@@ -20,6 +20,12 @@ I founded **IMPERIAL Core** to build AI systems whose actions people can verify.
 
 See the approach in practice. [Open Template Studio](https://oromaskevic23-cmd.github.io/Capital-Core-Public/reference/constructor-ai/studio/studio.html) · [Explore an invoice exception](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/dubai-2027/#walkthrough)
 
+## AI Safety & Responsible AI
+
+Alexander Romaskevich advocates AI safety and responsible AI through IMPERIAL Core's documented design principles, including human authority, bounded agent permissions and verifiable execution. IMPERIAL Core is a comprehensive AI-native ecosystem at the architectural level, with bounded laboratory prototypes and pilots; full production operation and independent certification remain unverified.
+
+[AI Safety Manifesto and Governance Evidence](docs/AI_SAFETY_MANIFESTO.md) · [Responsible disclosure](SECURITY.md)
+
 ## Who is Alexander Romaskevich?
 
 **Official identity:** Alexander Nikolaevich Romaskevich, publicly known as RomaskevicH. Founder · Owner · CEO of IMPERIAL Core. [Official website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) and [public GitHub portfolio](https://github.com/oromaskevic23-cmd) are the project-controlled identity and engineering references.
