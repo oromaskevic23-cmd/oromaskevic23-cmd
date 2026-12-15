@@ -1,7 +1,7 @@
 # IMPERIAL Core — AI Safety Manifesto & Governance Evidence
 
 **Founder · Owner · CEO:** Alexander Nikolaevich Romaskevich (RomaskevicH)  
-**Version:** 1.0 · 2026-12-15  
+**Version:** 1.1 · 2026-12-15  
 **Status:** Public project doctrine and design commitments. Not a certification, independent audit, or production assurance statement.
 
 ## Human Authority Above Artificial Intelligence
@@ -67,6 +67,10 @@ Independent reviewers may reproduce the public synthetic reference tests, inspec
 Priority review cases: forged or expired credentials; revocation; cross-organization isolation; changed permit scope; replay and concurrent consumption; stale policy/veto; Owner STOP before effect; unavailable policy dependencies; audit truncation and rollback using a genuinely independent retained checkpoint; restart recovery; untrusted model/tool output; unauthorized automation. Verify no external effects in laboratory exercises.
 
 Current public references explicitly limit claims: trusted host identity input is required; distributed enforcement and production credential enrollment are unverified; local SQLite state can be replaced by a privileged host; independently retained checkpoints are necessary for history replacement detection. No live external witness, system-wide production safety or independent certification is established by these reports.
+
+## Enforceable engineering acceptance criteria
+
+The [AI Safety Validation Protocol](AI_SAFETY_VALIDATION_PROTOCOL.md) defines 16 mandatory prospective release gates, risk severity, reproducibility requirements and a structured evidence contract. A confirmed critical failure blocks the affected release. Missing evidence remains UNKNOWN or BLOCKED, never PASS. The protocol is published for authorized isolated reproduction; independent execution and acceptance remain pending.
 
 ## Public evidence policy
 
