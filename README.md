@@ -42,6 +42,12 @@ Alexander Romaskevich advocates AI safety and responsible AI through IMPERIAL Co
 
 [Complete public engineering portfolio · 33 projects and references](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/) · [Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Additional corporate showcase](https://imperialcore.netlify.app/)
 
+## IMPERIAL Core product portfolio
+
+[**Explore the public product catalog**](docs/PUBLIC_PRODUCT_PORTFOLIO_20261216.md) — AI products, agent infrastructure, research and digital-asset projects, with source links, evidence boundaries and proposed engineering milestones.
+
+**Digital asset projects:** [IMPERIUM](https://github.com/oromaskevic23-cmd/IMPERIUM) · [NDB](https://github.com/oromaskevic23-cmd/N.D.B) · [NZT](https://github.com/oromaskevic23-cmd/NZT-) · [MONARCH](https://github.com/oromaskevic23-cmd/MONARCH). These remain within the separate CRYPTO IMPERIAL Ecosystem Boundary.
+
 ## Explore the engineering portfolio
 
 | Area | Public entry point | Evidence boundary |
@@ -156,10 +162,11 @@ Dubai 2027 concept artwork. [Explore the invoice project](https://oromaskevic23-
 <p align="center">
   <a href="https://github.com/oromaskevic23-cmd/IMPERIUM"><strong>IMPERIUM</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/oromaskevic23-cmd/N.D.B"><strong>NDB</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/oromaskevic23-cmd/NZT-"><strong>NZT</strong></a>
+  <a href="https://github.com/oromaskevic23-cmd/NZT-"><strong>NZT</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/oromaskevic23-cmd/MONARCH"><strong>MONARCH</strong></a>
 </p>
 
-**IMPERIUM** is a long-term architectural digital currency envisioned for AI agents worldwide. NDB and NZT are separate digital-asset research projects. These projects make no claim of current global adoption, liquidity or investment returns.
+**IMPERIUM** is a long-term architectural digital currency envisioned for AI agents worldwide. NDB, NZT and MONARCH are separate digital-asset projects. MONARCH's reported contract identity and network require independent verification. These projects make no claim of current global adoption, liquidity or investment returns.
 
 </details>
 
