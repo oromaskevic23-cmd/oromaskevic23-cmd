@@ -10,3 +10,14 @@
 /tools/check_corporate_symbol.py @oromaskevic23-cmd
 /tests/test_corporate_symbol_lock.py @oromaskevic23-cmd
 /.github/workflows/corporate-symbol-lock.yml @oromaskevic23-cmd
+
+# Canonical naming policy review (requires enforced repository protection)
+/canonical-names.yaml @oromaskevic23-cmd
+/tools/check_canonical_names.py @oromaskevic23-cmd
+/tests/test_canonical_names.py @oromaskevic23-cmd
+/.github/workflows/canonical-names-reusable.yml @oromaskevic23-cmd
+/.github/workflows/canonical-names-policy-tests.yml @oromaskevic23-cmd
+/governance/CANONICAL_NAMING.md @oromaskevic23-cmd
+/CHANGELOG* @oromaskevic23-cmd
+**/CHANGELOG* @oromaskevic23-cmd
+/docs/decisions/ @oromaskevic23-cmd

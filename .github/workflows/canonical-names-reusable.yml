@@ -1,0 +1,52 @@
+name: Canonical Naming Governance
+on:
+  workflow_call:
+    inputs:
+      policy_sha:
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  canonical-names:
+    name: canonical-names
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Validate immutable policy reference
+        env:
+          POLICY_SHA: ${{ inputs.policy_sha }}
+        run: |
+          [[ "$POLICY_SHA" =~ ^[0-9a-f]{40}$ ]]
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          path: caller
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: oromaskevic23-cmd/oromaskevic23-cmd
+          ref: ${{ inputs.policy_sha }}
+          path: policy
+          persist-credentials: false
+      - name: Verify policy and run tests
+        env:
+          POLICY_SHA: ${{ inputs.policy_sha }}
+        run: |
+          test "$(git -C policy rev-parse HEAD)" = "$POLICY_SHA"
+          python3 -m unittest discover -s policy/tests -p test_canonical_names.py
+      - name: Scan added content without executing caller code
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.sha }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 policy/tools/check_canonical_names.py --root caller --policy policy/canonical-names.yaml --repository "$REPOSITORY" --base "$BASE" --head "$HEAD" --report naming-report.json
+      - name: Preserve report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: canonical-names-report
+          path: naming-report.json
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.1",
+  "authority": "Architect",
+  "effective_date": "2026-12-17",
+  "policy": {
+    "mode": "strict",
+    "enforcement": "required_ci",
+    "fail_on_violation": true,
+    "preserve_git_history": true,
+    "resource_policy": "FREE_ONLY"
+  },
+  "canonical_names": [
+    "IMPERIAL Core",
+    "HANTER",
+    "ASTRA",
+    "CODEX",
+    "VELION",
+    "ORION",
+    "LEGION",
+    "Nano Core Agents",
+    "CONSTRUCTOR AI",
+    "CYBER HAK",
+    "IMPERIAL CLOUD",
+    "IMPERIAL SIMULATOR",
+    "CRYPTO IMPERIAL Ecosystem",
+    "Capital Core",
+    "AI Passport",
+    "Enterprise Skills",
+    "Guardian Core",
+    "Approval Gateway",
+    "Audit Ledger",
+    "Zero Trust",
+    "Public/Private Boundary",
+    "CRYPTO IMPERIAL Ecosystem Boundary"
+  ],
+  "forbidden_aliases": [
+    {
+      "match": [
+        "VELEON",
+        "\u0412\u0415\u041b\u0415\u041e\u041d"
+      ],
+      "replace_with": "VELION",
+      "case_sensitive": false
+    }
+  ],
+  "exclude_paths": [
+    "canonical-names.yaml",
+    "CHANGELOG*",
+    "**/CHANGELOG*",
+    "docs/decisions/**"
+  ],
+  "protected_identifiers": [
+    "repository_names",
+    "urls",
+    "code_identifiers",
+    "schema_identifiers",
+    "historical_records"
+  ],
+  "exceptions": {
+    "require_approval": true,
+    "require_audit_record": true,
+    "require_scope": true,
+    "require_justification": true
+  },
+  "approved_exceptions": [],
+  "distribution": {
+    "single_source_of_truth": true,
+    "pin_by_commit_sha": true,
+    "prohibit_mutable_refs": true,
+    "repository": "oromaskevic23-cmd/oromaskevic23-cmd"
+  },
+  "verification": {
+    "independent_qa": "required",
+    "inventory_with_commit_sha": "required",
+    "ci_report_artifact": "required",
+    "audit_ledger_integration": "unverified"
+  },
+  "architecture_contract": {
+    "name_registry_is_not_authority_hierarchy": true,
+    "command_chain": [
+      "Architect",
+      "HANTER",
+      "Federated Orchestrators",
+      "Nano Core Agents"
+    ],
+    "orchestration": "Federated Multi-Orchestrator Architecture",
+    "domain_structure": "Multiple organizations and professional teams; dynamic Nano Core Agents",
+    "owner_final_authority": true,
+    "owner_stop_dominant": true,
+    "global_runtime_orchestrator": false,
+    "change_authority": "Architect",
+    "change_requires_explicit_approval": true,
+    "security_requirements": [
+      "AI Passport",
+      "Enterprise Skills",
+      "Guardian Core",
+      "Approval Gateway",
+      "Audit Ledger",
+      "Zero Trust",
+      "Public/Private Boundary",
+      "CRYPTO IMPERIAL Ecosystem Boundary"
+    ]
+  }
+}
