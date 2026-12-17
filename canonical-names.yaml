@@ -37,7 +37,7 @@
     {
       "match": [
         "VELEON",
-        "ВЕЛЕОН"
+        "\u0412\u0415\u041b\u0415\u041e\u041d"
       ],
       "replace_with": "VELION",
       "case_sensitive": false
