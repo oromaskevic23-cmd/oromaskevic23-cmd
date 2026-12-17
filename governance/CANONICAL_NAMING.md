@@ -4,6 +4,21 @@ Architect decision: 2026-12-17. VELION is the canonical intelligence-core name.
 This public registry contains naming policy only, not private repository inventory.
 The registry is JSON-compatible YAML so the gate needs only the Python standard library.
 
+## Canonical authority and command structure
+
+The naming list is a vocabulary registry, not an authority model. The separately validated architecture contract preserves the Architect's final authority and Owner STOP dominance.
+
+```text
+Architect
+  -> HANTER (AI Command Center)
+     -> Federated Orchestrators (domain-scoped)
+        -> Nano Core Agents (multiple organizations, professional teams, dynamic populations)
+```
+
+HANTER coordinates missions; domain orchestrators retain bounded autonomy. No single global runtime orchestrator is authorized. VELION and ORION supply intelligence and collective intelligence, not independent authority over the Architect or HANTER. LEGION denotes professional AI teams. Security and ecosystem boundaries remain mandatory.
+
+The policy tests reject reversal of the command chain, introduction of a global runtime orchestrator, removal of Owner STOP or required boundaries, and reversal of HANTER/Nano Core Agents registry presentation order. This validates the structured registry, not arbitrary prose or diagram semantics. Independent review of architectural documents is still required. No agent or auditor may change the architecture contract without explicit Architect approval. CODEOWNERS and required checks must be enforced by repository rules, not merely documented.
+
 ## Deployment contract
 
 - Use the reusable workflow at an approved immutable commit SHA and supply that same SHA as its policy_sha input. Do not copy the registry into consumer repositories.

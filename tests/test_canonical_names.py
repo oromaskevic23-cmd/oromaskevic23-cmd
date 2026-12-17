@@ -43,6 +43,30 @@ class NamingTests(unittest.TestCase):
             g("add","."); g("commit","-qm","head"); head=g("rev-parse","HEAD")
             r=m.run(Path(d),base,head,"owner/repo",self.p)
             self.assertEqual(r["violations"],1); self.assertEqual(r["status"],"FAIL")
+    def test_architecture_contract(self):
+        m.validate_architecture_contract(self.p)
+    def test_reject_inverted_command_hierarchy(self):
+        self.p["architecture_contract"]["command_chain"] = ["Architect", "Nano Core Agents", "HANTER", "Federated Orchestrators"]
+        with self.assertRaises(ValueError):
+            m.validate_architecture_contract(self.p)
+    def test_reject_global_orchestrator(self):
+        self.p["architecture_contract"]["global_runtime_orchestrator"] = True
+        with self.assertRaises(ValueError):
+            m.validate_architecture_contract(self.p)
+    def test_reject_owner_stop_removal(self):
+        self.p["architecture_contract"]["owner_stop_dominant"] = False
+        with self.assertRaises(ValueError):
+            m.validate_architecture_contract(self.p)
+    def test_reject_boundary_removal(self):
+        self.p["architecture_contract"]["security_requirements"].remove("Public/Private Boundary")
+        with self.assertRaises(ValueError):
+            m.validate_architecture_contract(self.p)
+    def test_reject_registry_reordering(self):
+        names = self.p["canonical_names"]
+        h, n = names.index("HANTER"), names.index("Nano Core Agents")
+        names[h], names[n] = names[n], names[h]
+        with self.assertRaises(ValueError):
+            m.validate_architecture_contract(self.p)
     def test_bad_sha(self):
         with self.assertRaises(ValueError):
             m.run(ROOT,"main","0"*40,"owner/repo",self.p)

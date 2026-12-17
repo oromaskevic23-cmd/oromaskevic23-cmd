@@ -74,5 +74,31 @@
     "inventory_with_commit_sha": "required",
     "ci_report_artifact": "required",
     "audit_ledger_integration": "unverified"
+  },
+  "architecture_contract": {
+    "name_registry_is_not_authority_hierarchy": true,
+    "command_chain": [
+      "Architect",
+      "HANTER",
+      "Federated Orchestrators",
+      "Nano Core Agents"
+    ],
+    "orchestration": "Federated Multi-Orchestrator Architecture",
+    "domain_structure": "Multiple organizations and professional teams; dynamic Nano Core Agents",
+    "owner_final_authority": true,
+    "owner_stop_dominant": true,
+    "global_runtime_orchestrator": false,
+    "change_authority": "Architect",
+    "change_requires_explicit_approval": true,
+    "security_requirements": [
+      "AI Passport",
+      "Enterprise Skills",
+      "Guardian Core",
+      "Approval Gateway",
+      "Audit Ledger",
+      "Zero Trust",
+      "Public/Private Boundary",
+      "CRYPTO IMPERIAL Ecosystem Boundary"
+    ]
   }
 }

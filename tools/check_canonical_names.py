@@ -12,10 +12,32 @@ POLICY_REPO = "oromaskevic23-cmd/oromaskevic23-cmd"
 def git(root, *args):
     return subprocess.check_output(["git", "-C", str(root), *args])
 
+def validate_architecture_contract(p):
+    c = p["architecture_contract"]
+    if c["command_chain"] != ["Architect", "HANTER", "Federated Orchestrators", "Nano Core Agents"]:
+        raise ValueError("Canonical command hierarchy changed")
+    if c["orchestration"] != "Federated Multi-Orchestrator Architecture":
+        raise ValueError("Federation requirement changed")
+    if c["domain_structure"] != "Multiple organizations and professional teams; dynamic Nano Core Agents":
+        raise ValueError("Domain structure changed")
+    if any(c[k] is not True for k in ("name_registry_is_not_authority_hierarchy",
+                                        "owner_final_authority", "owner_stop_dominant",
+                                        "change_requires_explicit_approval")):
+        raise ValueError("Architect authority or separation of concerns changed")
+    if c["global_runtime_orchestrator"] is not False or c["change_authority"] != "Architect":
+        raise ValueError("Unauthorized orchestration or change authority")
+    security = {"AI Passport", "Enterprise Skills", "Guardian Core", "Approval Gateway",
+                "Audit Ledger", "Zero Trust", "Public/Private Boundary", "CRYPTO IMPERIAL Ecosystem Boundary"}
+    if set(c["security_requirements"]) != security or not security.issubset(p["canonical_names"]):
+        raise ValueError("Required governance boundaries missing")
+    if p["canonical_names"].index("HANTER") >= p["canonical_names"].index("Nano Core Agents"):
+        raise ValueError("Canonical registry presentation order changed")
+
 def load_policy(path):
     p = json.loads(Path(path).read_text(encoding="utf-8"))
     if p["schema_version"] != "1.0.1" or p["distribution"]["repository"] != POLICY_REPO:
         raise ValueError("Unexpected policy schema or source")
+    validate_architecture_contract(p)
     names = p["canonical_names"]
     if len(names) != len(set(names)) or not p["forbidden_aliases"]:
         raise ValueError("Invalid registry")
