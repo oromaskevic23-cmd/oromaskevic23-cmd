@@ -1,0 +1,43 @@
+#project-story:not([open]){display:none}
+#project-story{--gold:#edd098;--ink:#fbf3e6;margin:auto;padding:0;border:1px solid #856e48;border-radius:24px;overflow:visible;width:min(760px,calc(100% - 40px));max-height:none;background:#0e1621;color:var(--ink);box-shadow:0 22px 100px #000b;font:16px/1.65 system-ui,sans-serif;text-align:start}
+#project-story::backdrop{background:#050912d9;backdrop-filter:blur(6px)}
+#story-panel{max-height:min(91dvh,970px);overflow:auto;overscroll-behavior:contain;border-radius:inherit}
+#story-hero{position:relative;isolation:isolate;display:grid;align-content:end;min-height:clamp(220px,40vw,372px);padding:70px clamp(22px,5vw,54px) 28px;background:#132034;overflow:hidden}
+#story-hero img{z-index:-2;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 44%;border:0;border-radius:0}
+#story-hero::after{content:"";z-index:-1;position:absolute;inset:0;background:linear-gradient(180deg,#080e1940 0,#080e1920 26%,#090e19ee 100%);pointer-events:none}
+#story-close{position:absolute;z-index:2;inset:12px 12px auto auto;min-height:44px;padding:8px 15px;border:1px solid #b69c6e;border-radius:999px;background:#101927;color:#fff7e8;font:600 14px/1 system-ui;cursor:pointer}
+#story-title{font:600 clamp(32px,7vw,60px)/1.04 Georgia,serif;letter-spacing:-.035em;margin:0;text-wrap:balance;color:var(--ink)}
+#story-kicker,#story-status-label{font-size:11px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+#story-copy{padding:20px clamp(22px,5vw,54px) 33px}
+#story-lead{margin:0 0 18px;font-size:clamp(16px,3vw,20px);color:#f3ecdf}
+#story-proof{border-left:2px solid #ae9060;padding:7px 14px;margin:0 0 22px;background:#182437}
+#story-status-label{display:block;margin-bottom:2px}
+#story-status{margin:0;color:#e0e5ed;font-size:14px}
+#story-source{box-sizing:border-box;display:inline-flex;align-items:center;min-height:44px;padding:8px 17px;border:1px solid #bca26c;border-radius:999px;color:#fff0cc;background:#202b3e;text-decoration:none;font-weight:650}
+#story-source:hover,#story-close:hover{background:#344259}
+#project-story :focus-visible,[data-story-title]:focus-visible{outline:3px solid #f6d393;outline-offset:3px}
+.product .story-plus{font:600 21px/1 system-ui;letter-spacing:0}
+.story-tile-image{display:block;width:100%;aspect-ratio:2.13;object-fit:cover;margin:0 0 .7rem;border-radius:9px;border:1px solid #a88f5d75;background:#111b2a}
+.story-tile-link{display:block;text-decoration:none}
+.story-tile-link:hover .story-tile-image{border-color:#ecd1a0}
+.story-tile-link .story-access{display:block;font:600 13px/1.35 system-ui;color:inherit;margin-top:5px;text-decoration:underline;text-underline-offset:.22em}
+@media(max-width:520px){#project-story{width:calc(100% - 20px);border-radius:18px}#story-panel{max-height:92dvh}#story-hero{min-height:228px}#story-copy{padding-bottom:26px}}
+.story-expand{margin:16px 0 0}
+.story-expand>summary{width:fit-content;max-width:100%;box-sizing:border-box;margin:0 0 14px;padding:9px 16px;border:1px solid #a79062;border-radius:999px;color:#efd8a8;font-weight:650;cursor:pointer;min-height:44px}
+.story-expand>summary:hover{background:#242334;color:#fff1d4}
+.story-more-card .product-copy .icon{display:none}
+.story-more-card .product-copy h3{overflow-wrap:anywhere}
+.story-link-arrow{display:block;width:12px;height:12px;margin-inline-start:9px;background:linear-gradient(135deg,transparent 45%,currentColor 46%,currentColor 55%,transparent 56%);border-top:1.5px solid;border-right:1.5px solid;box-sizing:border-box;position:relative;top:-1px}
+#story-value-block{border-top:1px solid #a793684d;margin:20px 0 18px;padding-top:16px}
+#story-value-block h3{margin:0 0 6px;font:700 15px/1.4 system-ui;color:var(--gold)}
+#story-value-block #story-value{margin:0;color:#e0e5ed;font:400 15px/1.7 system-ui}
+
+.product-catalogue .product-copy{padding-inline-end:12px}.product-catalogue h3{overflow-wrap:anywhere}
+
+/* Reveal the whole approved product artwork without stretching or cropping. */
+#story-hero img{object-fit:contain;object-position:center}
+#story-hero::after{background:linear-gradient(180deg,#080e1920 0,#080e1910 30%,#090e19ed 100%)}
+#projects .founder-story-art{display:block;color:inherit}
+#projects .project-art.paired .founder-story-art{width:calc((100% - 8px)/2);height:100%;min-width:0}
+#projects .project-art.paired .founder-story-art img{width:100%;height:100%}
+#projects .founder-story-art:hover .project-art,#projects .founder-story-art:focus-visible .project-art{border-color:#ecd1a0}
