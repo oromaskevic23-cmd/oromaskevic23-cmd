@@ -42,6 +42,21 @@ Alexander Romaskevich advocates AI safety and responsible AI through IMPERIAL Co
 
 [Complete public engineering portfolio · 33 projects and references](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/) · [Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Additional corporate showcase](https://imperialcore.netlify.app/)
 
+## Cloud infrastructure · verified regions
+
+Cloud-provider project and service configurations (22 December 2026):
+
+| Region | Provider |
+| --- | --- |
+| Frankfurt, Germany | Render · Supabase · Neon |
+| Oregon, United States | Render |
+| Northern Virginia, United States | Neon (AWS us-east-1) |
+| Singapore | Render |
+
+Frankfurt is the primary configured Render region. These are third-party cloud deployments, including development and testing environments, not privately owned data centres or evidence of continuous availability or full production integration. GitHub Pages and Netlify provide website hosting; no fixed server city is claimed. Future and unverified regions are not presented as deployed.
+
+[Cloud infrastructure on the official website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/#cloud-infrastructure) · [Render regions](https://render.com/docs/regions) · [Supabase regions](https://supabase.com/docs/guides/platform/regions) · [Neon region information](https://neon.com/docs/guides/drizzle)
+
 ## IMPERIAL Core product portfolio
 
 [**Explore the public product catalog**](docs/PUBLIC_PRODUCT_PORTFOLIO_20261216.md) — AI products, agent infrastructure, research and digital-asset projects, with source links, evidence boundaries and proposed engineering milestones.
