@@ -4,7 +4,7 @@ import json
 import sys
 from pathlib import Path
 
-FILES = ("catalog.json", "availability.json", "references.json", "analytics.json", "hanter-candidates.json", "provenance.txt")
+FILES = ("multilingual.json", "catalog.json", "availability.json", "references.json", "analytics.json", "hanter-candidates.json", "provenance.txt")
 
 def manifest(root):
     entries = {}
