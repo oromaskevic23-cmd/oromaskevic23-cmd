@@ -52,3 +52,19 @@
 ## Evidence boundaries
 
 IMPERIUM is a long-term architectural digital currency envisioned for AI agents worldwide; current global adoption and market status are not established. The CRYPTO IMPERIAL Ecosystem Boundary and Public/Private Boundary apply. Third-party rights remain with their respective owners. Consult the linked sources for evidence and limitations. This optional discovery document does not guarantee crawling, indexing or inclusion in AI answers.
+
+
+## Multilingual portfolio catalogs
+
+- [en](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/): 36 public entries and references.
+- [ru](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/ru/): 36 public entries and references.
+- [uk](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/uk/): 36 public entries and references.
+- [de](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/de/): 36 public entries and references.
+- [fr](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/fr/): 36 public entries and references.
+- [es](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/es/): 36 public entries and references.
+- [pt](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/pt/): 36 public entries and references.
+- [zh](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/zh/): 36 public entries and references.
+- [ja](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/ja/): 36 public entries and references.
+- [ar](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/ar/): 36 public entries and references.
+
+Translations are not independently reviewed. Search indexing is unverified.
