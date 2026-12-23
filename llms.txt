@@ -1,0 +1,54 @@
+# IMPERIAL Core — Alexander Romaskevich
+
+> Official public portfolio of Alexander Nikolaevich Romaskevich (RomaskevicH), Founder, Owner and CEO of IMPERIAL Core. Public architecture, research, bounded prototypes and references; not a claim of production deployment or independent certification.
+
+## Official sources
+
+- [Founder profile](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/)
+- [IMPERIAL Core](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/)
+- [Public project catalog](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/)
+- [Engineering evidence](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/engineering/)
+- [Founder attribution](https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/AUTHORS.md)
+
+## Public projects and references
+
+- [VELION](https://github.com/oromaskevic23-cmd/VELION-LLM-Public)
+- [CONSTRUCTOR AI](https://github.com/oromaskevic23-cmd/CONSTRUCTOR-AI)
+- [HANTER](https://github.com/oromaskevic23-cmd/HANTER-Public)
+- [Universal Nano Core Agents](https://github.com/oromaskevic23-cmd/Nano-Core-Agents-Public)
+- [LEGION](https://github.com/oromaskevic23-cmd/Legion-Public)
+- [ORION](https://github.com/oromaskevic23-cmd/ORION-Public)
+- [CYBER HAK](https://github.com/oromaskevic23-cmd/CYBER-HAK-Public)
+- [IMPERIAL Plugins](https://github.com/oromaskevic23-cmd/IMPERIAL-Plugins)
+- [IMPERIAL n8n Automation](https://github.com/oromaskevic23-cmd/IMPERIAL-n8n-Automation)
+- [IMPERIAL IPU](https://github.com/oromaskevic23-cmd/IMPERIAL-IPU)
+- [Jem](https://github.com/oromaskevic23-cmd/Jem)
+- [IMPERIAL-Venture-Factory](https://github.com/oromaskevic23-cmd/IMPERIAL-Venture-Factory)
+- [Capital Core](https://github.com/oromaskevic23-cmd/Capital-Core-Public)
+- [CRYPTO IMPERIAL Ecosystem](https://github.com/oromaskevic23-cmd/CRYPTO-IMPERIAL-Ecosystem-Public)
+- [IMPERIUM](https://github.com/oromaskevic23-cmd/IMPERIUM)
+- [NDB](https://github.com/oromaskevic23-cmd/N.D.B)
+- [LISA](https://github.com/oromaskevic23-cmd/Lisa-)
+- [IMPERIAL AGI](https://github.com/oromaskevic23-cmd/IMPERIAL-AGI)
+- [AGY](https://github.com/oromaskevic23-cmd/AGY)
+- [Codex Enterprise IMPERIAL Skills](https://github.com/oromaskevic23-cmd/Codex-Enterprise-IMPERIAL-Skills)
+- [IMPERIAL CRM Autopilot](https://github.com/oromaskevic23-cmd/IMPERIAL-CRM-Autopilot)
+- [IMPERIAL Skills](https://github.com/oromaskevic23-cmd/IMPERIAL-Skill)
+- [IMPERIAL Core — Supabase Integration](https://github.com/oromaskevic23-cmd/Supabase)
+- [Guardian Core](https://github.com/oromaskevic23-cmd/GUARDIAN-CORE)
+- [Approval Gateway](https://github.com/oromaskevic23-cmd/APPROVAL-GATEWAY)
+- [Audit Ledger](https://github.com/oromaskevic23-cmd/AUDIT-LEDGER)
+- [Zero Trust](https://github.com/oromaskevic23-cmd/ZERO-TRUST)
+- [IMPERIAL AUTOPILOT](https://github.com/oromaskevic23-cmd/IMPERIAL-AUTOPILOT)
+- [IMPERIAL ONE](https://github.com/oromaskevic23-cmd/IMPERIAL-DUBAI-2027-Public)
+- [IMPERIAL Core Investor Relations](https://github.com/oromaskevic23-cmd/IMPERIAL-CORE-INVESTOR-RELATIONS)
+- [IMPERIAL Core Governance Blueprint](https://github.com/oromaskevic23-cmd/IMPERIAL-Core-US-HoldCo-Founder-Control-Blueprint)
+- [NZT](https://github.com/oromaskevic23-cmd/NZT-)
+- [IMPERIAL ART](https://github.com/oromaskevic23-cmd/IMPERIAL-ART)
+- [MONARCH](https://github.com/oromaskevic23-cmd/MONARCH)
+- [IMPERIAL CLOUD](https://github.com/oromaskevic23-cmd/IMPERIAL-CORE-CLOUD-PUBLIC)
+- [Memori](https://github.com/oromaskevic23-cmd/Memori-)
+
+## Evidence boundaries
+
+IMPERIUM is a long-term architectural digital currency envisioned for AI agents worldwide; current global adoption and market status are not established. The CRYPTO IMPERIAL Ecosystem Boundary and Public/Private Boundary apply. Third-party rights remain with their respective owners. Consult the linked sources for evidence and limitations. This optional discovery document does not guarantee crawling, indexing or inclusion in AI answers.
