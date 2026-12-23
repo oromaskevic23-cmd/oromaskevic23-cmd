@@ -23,6 +23,14 @@ class EventTests(unittest.TestCase):
         t["approval_required"] = False
         with self.assertRaises(ValueError):
             self.run_export(t)
+    def test_localized_catalog(self):
+        self.assertEqual(len(self.run_export(self.task(BASE + "projects/ar/"))["events"]), 1)
+    def test_multilingual_event(self):
+        t = dict(source="multilingual", status="FAIL", approval_required=True)
+        self.assertFalse(self.run_export(t)["events"][0]["execution_allowed"])
+    def test_unapproved_language(self):
+        with self.assertRaises(ValueError):
+            self.run_export(self.task(BASE + "projects/xx/"))
     def test_unknown_owner(self):
         self.assertEqual(self.run_export(self.task())["events"][0]["owner_stop"], "UNKNOWN")
 
