@@ -16,11 +16,27 @@ jobs:
           ref: gh-pages
           path: public-site
           persist-credentials: false
+      - name: Prepare evidence directory
+        run: mkdir -p evidence
       - name: Validate public catalog
-        run: python3 scripts/check_public_catalog.py public-site/projects/index.html
+        run: python3 scripts/check_public_catalog.py public-site/projects/index.html > evidence/catalog.json
       - name: Check public HTTPS availability
         if: always()
-        run: python3 scripts/check_public_availability.py
+        run: python3 scripts/check_public_availability.py > evidence/availability.json
       - name: Check public repository references
         if: always()
-        run: python3 scripts/check_public_references.py public-site/projects/index.html
+        run: python3 scripts/check_public_references.py public-site/projects/index.html > evidence/references.json
+      - name: Record source provenance
+        if: always()
+        run: |
+          mkdir -p evidence
+          printf 'workflow_run=%s\nsource_commit=%s\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" > evidence/provenance.txt
+          git -C public-site rev-parse HEAD >> evidence/provenance.txt || true
+      - name: Preserve evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-visibility-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/
+          retention-days: 14
+          if-no-files-found: error
