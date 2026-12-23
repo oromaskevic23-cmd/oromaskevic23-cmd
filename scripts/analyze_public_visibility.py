@@ -5,7 +5,7 @@ from pathlib import Path
 def summarize(root):
     tasks = []
     counts = {"PASS": 0, "FAIL": 0, "UNKNOWN": 0}
-    for name in ("catalog", "availability", "references"):
+    for name in ("catalog", "availability", "references", "multilingual"):
         try:
             report = json.loads((root / (name + ".json")).read_text())
             rows = report.get("results", [report])
