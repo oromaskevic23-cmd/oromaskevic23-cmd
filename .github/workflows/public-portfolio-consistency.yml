@@ -44,6 +44,14 @@ jobs:
       - name: Prepare HANTER event candidates
         if: always()
         run: python3 scripts/export_hanter_visibility_events.py > evidence/hanter-candidates.json
+      - name: Generate evidence integrity manifest
+        if: always()
+        run: |
+          mkdir -p evidence
+          python3 scripts/public_evidence_integrity.py
+      - name: Verify evidence integrity manifest
+        if: always()
+        run: python3 scripts/public_evidence_integrity.py verify
       - name: Preserve evidence
         if: always()
         uses: actions/upload-artifact@v4
