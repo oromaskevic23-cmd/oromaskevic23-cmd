@@ -1,7 +1,23 @@
 """Prepare local HANTER candidate events; no delivery or execution."""
 import hashlib
 import json
+import re
 from pathlib import Path
+
+BASE = "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"
+PUBLIC_PAGES = {BASE + p for p in ("", "projects/", "sitemap.xml", "llms.txt")}
+PUBLIC_REPO = re.compile(r"https://github\.com/oromaskevic23-cmd/[A-Za-z0-9_.-]+(?:/blob/[A-Za-z0-9_.-]+/AUTHORS\.md)?")
+
+def allowed_target(source, target):
+    if not isinstance(target, str):
+        return False
+    if target == source:
+        return True
+    if source == "availability":
+        return target in PUBLIC_PAGES
+    if source == "references":
+        return PUBLIC_REPO.fullmatch(target) is not None
+    return False
 
 def export(report):
     if not isinstance(report, dict) or report.get("automatic_mutation") is not False:
@@ -14,7 +30,7 @@ def export(report):
         if not isinstance(task, dict) or task.get("status") not in ("FAIL", "UNKNOWN") or task.get("source") not in ("catalog", "availability", "references") or task.get("approval_required") is not True:
             raise ValueError("invalid task")
         target = task.get("target", task["source"])
-        if not isinstance(target, str) or len(target) > 2048:
+        if not allowed_target(task["source"], target):
             raise ValueError("invalid target")
         payload = {"source": task["source"], "status": task["status"], "target": target}
         key = hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
