@@ -40,7 +40,7 @@ Alexander Romaskevich advocates AI safety and responsible AI through IMPERIAL Co
 
 **IMPERIAL Core** was founded and is owned by Alexander Romaskevich (RomaskevicH), who serves as its CEO. Its public work focuses on federated AI orchestration, governed Nano Core Agents, software engineering, cybersecurity and verifiable execution. If you searched for “IMPERIAL Cor”, the technology project's correct name is IMPERIAL Core.
 
-[Complete public engineering portfolio · 33 projects and references](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/) · [Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Additional corporate showcase](https://imperialcore.netlify.app/)
+[Complete public engineering portfolio · 36 public catalog entries (projects and references)](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/) · [Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core-preview/) · [Additional corporate showcase](https://imperialcore.netlify.app/)
 
 ## Cloud infrastructure · verified regions
 
