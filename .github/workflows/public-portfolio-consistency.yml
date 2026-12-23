@@ -18,6 +18,8 @@ jobs:
           persist-credentials: false
       - name: Test evidence analytics
         run: python3 scripts/test_public_visibility.py
+      - name: Test HANTER event export
+        run: python3 scripts/test_hanter_visibility_events.py
       - name: Prepare evidence directory
         run: mkdir -p evidence
       - name: Validate public catalog
