@@ -59,6 +59,9 @@ Frankfurt is the primary configured Render region. These are third-party cloud d
 
 ## IMPERIAL Core product portfolio
 
+[**Expanded public repository discovery index — 23 December 2026**](docs/PUBLIC_REPOSITORY_DISCOVERY_20261223.md) — 34 public repository references for discovering Alexander Romaskevich's engineering portfolio, subject to canonical project classification and evidence boundaries. This is not a count of deployed products.
+
+
 [**Explore the public product catalog**](docs/PUBLIC_PRODUCT_PORTFOLIO_20261216.md) — AI products, agent infrastructure, research and digital-asset projects, with source links, evidence boundaries and proposed engineering milestones.
 
 **Digital asset projects:** [IMPERIUM](https://github.com/oromaskevic23-cmd/IMPERIUM) · [NDB](https://github.com/oromaskevic23-cmd/N.D.B) · [NZT](https://github.com/oromaskevic23-cmd/NZT-) · [MONARCH](https://github.com/oromaskevic23-cmd/MONARCH). These remain within the separate CRYPTO IMPERIAL Ecosystem Boundary.
