@@ -61,7 +61,7 @@ Frankfurt is the primary configured Render region. These are third-party cloud d
 
 ### Multilingual public portfolio
 
-[English catalog](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/) · [Русский](docs/PUBLIC_PORTFOLIO_RU.md) · [Українська](docs/PUBLIC_PORTFOLIO_UK.md) · [Deutsch](docs/PUBLIC_PORTFOLIO_DE.md) · [Français](docs/PUBLIC_PORTFOLIO_FR.md) · [Español](docs/PUBLIC_PORTFOLIO_ES.md) · [Português](docs/PUBLIC_PORTFOLIO_PT.md) · [简体中文](docs/PUBLIC_PORTFOLIO_ZH.md) · [日本語](docs/PUBLIC_PORTFOLIO_JA.md) · [العربية](docs/PUBLIC_PORTFOLIO_AR.md)
+[English catalog](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/projects/) · [Russian](docs/PUBLIC_PORTFOLIO_RU.md) · [Ukrainian](docs/PUBLIC_PORTFOLIO_UK.md) · [Deutsch](docs/PUBLIC_PORTFOLIO_DE.md) · [Français](docs/PUBLIC_PORTFOLIO_FR.md) · [Español](docs/PUBLIC_PORTFOLIO_ES.md) · [Português](docs/PUBLIC_PORTFOLIO_PT.md) · [Simplified Chinese](docs/PUBLIC_PORTFOLIO_ZH.md) · [Japanese](docs/PUBLIC_PORTFOLIO_JA.md) · [Arabic](docs/PUBLIC_PORTFOLIO_AR.md)
 
 36 catalog entries per language, including project references. Translations are not independently reviewed; search indexing is unverified.
 
