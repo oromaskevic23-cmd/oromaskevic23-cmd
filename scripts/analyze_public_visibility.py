@@ -11,9 +11,10 @@ def summarize(root):
             rows = report.get("results", [report])
             if not isinstance(rows, list) or not rows:
                 raise ValueError("empty report")
+            if any(not isinstance(row, dict) or not isinstance(row.get("status"), str) or row["status"] not in counts for row in rows):
+                raise ValueError("invalid evidence row")
             for row in rows:
-                status = row.get("status", "UNKNOWN")
-                status = status if status in counts else "UNKNOWN"
+                status = row["status"]
                 counts[status] += 1
                 if status != "PASS":
                     tasks.append({"source": name, "target": row.get("url", name), "status": status, "priority": "P1" if status == "FAIL" else "P2", "action": "VERIFY_AND_PROPOSE_REPAIR", "approval_required": True})
