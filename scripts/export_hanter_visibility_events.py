@@ -6,6 +6,7 @@ from pathlib import Path
 
 BASE = "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"
 PUBLIC_PAGES = {BASE + p for p in ("", "projects/", "sitemap.xml", "llms.txt")}
+PUBLIC_PAGES.update(BASE + "projects/" + lang + "/" for lang in ("ru", "uk", "de", "fr", "es", "pt", "zh", "ja", "ar"))
 PUBLIC_REPO = re.compile(r"https://github\.com/oromaskevic23-cmd/[A-Za-z0-9_.-]+(?:/blob/[A-Za-z0-9_.-]+/AUTHORS\.md)?")
 
 def allowed_target(source, target):
@@ -27,7 +28,7 @@ def export(report):
         raise ValueError("invalid tasks")
     events = {}
     for task in tasks:
-        if not isinstance(task, dict) or task.get("status") not in ("FAIL", "UNKNOWN") or task.get("source") not in ("catalog", "availability", "references") or task.get("approval_required") is not True:
+        if not isinstance(task, dict) or task.get("status") not in ("FAIL", "UNKNOWN") or task.get("source") not in ("catalog", "availability", "references", "multilingual") or task.get("approval_required") is not True:
             raise ValueError("invalid task")
         target = task.get("target", task["source"])
         if not allowed_target(task["source"], target):
