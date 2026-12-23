@@ -32,6 +32,11 @@ jobs:
           mkdir -p evidence
           printf 'workflow_run=%s\nsource_commit=%s\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" > evidence/provenance.txt
           git -C public-site rev-parse HEAD >> evidence/provenance.txt || true
+      - name: Analyze visibility evidence
+        if: always()
+        run: |
+          mkdir -p evidence
+          python3 scripts/analyze_public_visibility.py > evidence/analytics.json
       - name: Preserve evidence
         if: always()
         uses: actions/upload-artifact@v4
