@@ -73,6 +73,14 @@ Frankfurt is the primary configured Render region. These are third-party cloud d
 
 **Digital asset projects:** [IMPERIUM](https://github.com/oromaskevic23-cmd/IMPERIUM) · [NDB](https://github.com/oromaskevic23-cmd/N.D.B) · [NZT](https://github.com/oromaskevic23-cmd/NZT-) · [MONARCH](https://github.com/oromaskevic23-cmd/MONARCH). These remain within the separate CRYPTO IMPERIAL Ecosystem Boundary.
 
+## IMPERIAL Core — ecosystem architecture and technical due diligence
+
+IMPERIAL Core is designed as one federated AI-native ecosystem, not a monolithic repository. Specialized repositories document bounded responsibilities and versioned interfaces under a shared governance architecture. Integration maturity varies; the complete production runtime and independent certification are not verified.
+
+**Start here:** [Unified architecture and integration evidence](docs/UNIFIED_ECOSYSTEM_EVIDENCE.md) · [Machine-readable ecosystem graph](docs/ECOSYSTEM_GRAPH.json) · [Scoped evidence index](docs/EVIDENCE_INDEX.json) · [Investor Relations](https://github.com/oromaskevic23-cmd/IMPERIAL-CORE-INVESTOR-RELATIONS).
+
+For technical and AI-assisted due diligence, inspect source revisions, integration receipts, evidence classes and limitations. An architectural relationship does not by itself establish an operational integration. No investment return, valuation, deployment scale or independent endorsement is implied.
+
 ## Explore the engineering portfolio
 
 | Area | Public entry point | Evidence boundary |
