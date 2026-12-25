@@ -3,7 +3,7 @@
 <p align="center">Alexander Nikolaevich Romaskevich · RomaskevicH</p>
 
 <p align="center">
-  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><img src="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/assets/alexander-romaskevich-founder-portrait.jpg" alt="Portrait of Alexander Romaskevich, Founder and Owner of IMPERIAL Core" width="176" /></a>
+  <a href="https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"><img src="assets/alexander-romaskevich-founder-portrait.jpg" alt="Portrait of Alexander Romaskevich, Founder and Owner of IMPERIAL Core" width="176" /></a>
 </p>
 
 <p align="center">
