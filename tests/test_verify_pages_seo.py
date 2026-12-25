@@ -1,8 +1,12 @@
 """Regression tests for Google ProfilePage timestamps and evidence states."""
 import unittest
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from tools.verify_pages_seo import (
     FOUNDER, SEOError, validate_google_observation, validate_profile_page_dates,
+    PUBLIC_PROJECTS, REFERENCE_PROJECTS, SHOWCASE, showcase_urls, validate_project_portfolio,
 )
 
 
@@ -76,6 +80,35 @@ class GoogleEvidenceTests(unittest.TestCase):
         status["google_indexed"] = "INDEXED"
         with self.assertRaises(SEOError):
             validate_google_observation(status)
+
+
+class CurrentPublicationTests(unittest.TestCase):
+    def test_showcase_paths_and_distinct_catalogs(self):
+        self.assertEqual(SHOWCASE, FOUNDER+"imperial-core-preview/")
+        self.assertEqual(len(showcase_urls()),15)
+        self.assertEqual(len(PUBLIC_PROJECTS),36)
+        self.assertEqual(len(REFERENCE_PROJECTS),23)
+        self.assertTrue(REFERENCE_PROJECTS < PUBLIC_PROJECTS)
+
+    def test_localized_catalog_rejects_missing_duplicate_or_extra_links(self):
+        links=["https://github.com/oromaskevic23-cmd/"+n for n in sorted(PUBLIC_PROJECTS)]
+        items=[{"position":i,"item":{"url":u}} for i,u in enumerate(links,1)]
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            path=root/"page.html"
+            def render(entries,visible):
+                collection={"@type":"CollectionPage","mainEntity":{"@type":"ItemList","itemListElement":entries}}
+                path.write_text('<script type="application/ld+json">'+json.dumps(collection)+'</script>'+
+                                ''.join('<a href="'+u+'">project</a>' for u in visible))
+            render(items,links)
+            validate_project_portfolio(root,"page.html",localized=True)
+            for entries,visible in [(items[:-1],links),
+                    (items[:-1]+[items[0]],links),
+                    (items,links[:-1]),
+                    (items,links+["https://github.com/oromaskevic23-cmd/unknown-project"])]:
+                render(entries,visible)
+                with self.assertRaises(SEOError):
+                    validate_project_portfolio(root,"page.html",localized=True)
 
 
 if __name__ == "__main__":

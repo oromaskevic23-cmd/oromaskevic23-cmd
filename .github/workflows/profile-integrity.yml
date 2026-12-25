@@ -8,6 +8,9 @@ on:
       - assets/imperial-core-diamond-20261116.jpg
       - assets/ai-passport-concept-20261116.jpg
       - assets/alexander-romaskevich-portrait-20261110.jpg
+      - assets/alexander-romaskevich-founder-portrait.jpg
+      - assets/imperial-core-dubai-luxury-profile-20261123.jpg
+      - assets/dubai-social-preview-20261123.jpg
       - assets/hanter-banner-diamond-20261116.jpg
       - tools/verify_profile.py
       - tests/test_verify_profile.py

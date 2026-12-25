@@ -17,7 +17,8 @@ from urllib.parse import urlparse, unquote
 
 FOUNDER = "https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/"
 ECOSYSTEM = "https://oromaskevic23-cmd.github.io/Capital-Core-Public/"
-SHOWCASE = FOUNDER + "imperial-core/"
+SHOWCASE = FOUNDER + "imperial-core-preview/"
+PORTRAIT = FOUNDER + "assets/alexander-romaskevich-founder-portrait.jpg"
 SHOWCASE_LANGS = {"en", "en-US", "uk", "ru", "de-CH", "fr", "es", "pt", "ja", "zh", "ar", "it", "pl", "tr", "ko"}
 GITHUB_PROFILE = "https://github.com/oromaskevic23-cmd"
 LOCALES = {"en", "uk", "ru", "de", "fr", "es", "pt", "ja", "zh", "ar"}
@@ -173,7 +174,9 @@ def validate_page(site: Path, prefix: str, url: str):
            "Unexpected document language " + url)
     descriptions = [m.get("content", "") for m in parser.head_meta
                     if m.get("name", "").lower() == "description"]
-    demand(len(descriptions) == 1 and len(descriptions[0]) >= 40,
+    # CJK prose conveys more information per character; require meaningful text.
+    description_min = 20 if parser.lang in ("zh", "ja") else 40
+    demand(len(descriptions) == 1 and len(descriptions[0]) >= description_min,
            "Missing unique meaningful meta description " + url)
     directives = ",".join(m.get("content", "") for m in parser.head_meta
                          if m.get("name", "").lower() in ("robots", "googlebot")).lower()
@@ -191,7 +194,17 @@ def validate_page(site: Path, prefix: str, url: str):
         ECOSYSTEM + "reference/projects/",
         ECOSYSTEM + "reference/velion/",
     }
-    required = {"x-default", "en"} if english_only else {"x-default", "en", "ru", "uk"}
+    localized_catalog = url in {FOUNDER+"projects/"+l+"/" for l in LOCALES-{"en"}}
+    single_language = url in {FOUNDER+x+"/" for x in
+                               ("romaskevich-authorship","imperium","ndb","dubai-2027")}
+    required = set() if single_language else {"x-default", "en"} if english_only else {"x-default", "en", "ru", "uk"}
+    if single_language:
+        demand(parser.lang == "en" and not alt, "Unexpected translation declaration for English-only page "+url)
+    if localized_catalog:
+        expected = {**{l:FOUNDER+"projects/"+("" if l=="en" else l+"/") for l in LOCALES},
+                    "x-default":FOUNDER+"projects/"}
+        actual = {l.get("hreflang"):l.get("href") for l in parser.head_links if l.get("rel")=="alternate"}
+        demand(actual==expected, "Incomplete catalog language alternatives "+url)
     demand(required.issubset(alt),
            "Missing declared language alternatives " + url)
     demand(parser.scripts, "No JSON-LD " + url)
@@ -204,6 +217,25 @@ def validate_page(site: Path, prefix: str, url: str):
         graphs.extend(data.get("@graph", [data]) if isinstance(data, dict) else data)
     validate_profile_page_dates(graphs, url)
     people = [g for g in graphs if isinstance(g, dict) and g.get("@type") == "Person"]
+    if localized_catalog:
+        collections=[g for g in graphs if isinstance(g,dict) and g.get("@type")=="CollectionPage"]
+        demand(len(collections)==1 and collections[0].get("url")==url and
+               collections[0].get("inLanguage")==parser.lang and
+               collections[0].get("about",{}).get("@id")==SHOWCASE+"#organization",
+               "Missing canonical localized collection identity "+url)
+        demand(not people, "Unexpected duplicate founder identity on localized catalog "+url)
+        validate_project_portfolio(site, url[len(prefix):]+"index.html", localized=True)
+        return parser.lang
+    if url == FOUNDER+"dubai-2027/":
+        # Existing single-language product page uses Organization + SoftwareApplication,
+        # not a founder profile. This validates read-only metadata, not contest eligibility.
+        organizations=[g for g in graphs if isinstance(g,dict) and g.get("@type")=="Organization"]
+        apps=[g for g in graphs if isinstance(g,dict) and (g.get("@type")=="SoftwareApplication" or
+                (isinstance(g.get("@type"),list) and "SoftwareApplication" in g["@type"]))]
+        demand(len(organizations)==1 and organizations[0].get("name")=="IMPERIAL Core" and
+               organizations[0].get("url")==SHOWCASE and len(apps)==1 and not people,
+               "Unexpected product schema identity "+url)
+        return parser.lang
     demand(len(people) == 1, "Missing or duplicate Person entity " + url)
     person = people[0]
     demand(person.get("name") == "Alexander Romaskevich",
@@ -215,7 +247,7 @@ def validate_page(site: Path, prefix: str, url: str):
            "Missing verified GitHub identity " + url)
     if url.startswith(SHOWCASE):
         demand(showcase_urls().get(parser.lang) == url, "Mismatched showcase locale for " + url)
-        demand(person.get("image") == FOUNDER + "assets/alexander-romaskevich-portrait.jpeg",
+        demand(person.get("image") == PORTRAIT,
                "Canonical founder portrait missing from showcase identity " + url)
         organizations = [g for g in graphs if g.get("@type") == "Organization"]
         demand(len(organizations) == 1 and organizations[0].get("url") == SHOWCASE
@@ -266,7 +298,7 @@ def validate_evidence_index(site: Path):
 
 
 
-PUBLIC_PROJECTS = {
+REFERENCE_PROJECTS = {
     "VELION-LLM-Public", "CONSTRUCTOR-AI", "HANTER-Public",
     "Nano-Core-Agents-Public", "Legion-Public", "ORION-Public",
     "CYBER-HAK-Public", "IMPERIAL-Plugins", "IMPERIAL-n8n-Automation",
@@ -277,6 +309,13 @@ PUBLIC_PROJECTS = {
     "IMPERIAL-CRM-Autopilot", "IMPERIAL-Skill", "Supabase",
 }
 
+PUBLIC_PROJECTS = REFERENCE_PROJECTS | {
+    "GUARDIAN-CORE","APPROVAL-GATEWAY","AUDIT-LEDGER","ZERO-TRUST","IMPERIAL-AUTOPILOT",
+    "IMPERIAL-DUBAI-2027-Public","IMPERIAL-CORE-INVESTOR-RELATIONS",
+    "IMPERIAL-Core-US-HoldCo-Founder-Control-Blueprint","NZT-","IMPERIAL-ART","MONARCH",
+    "IMPERIAL-CORE-CLOUD-PUBLIC","Memori-",
+}
+
 PRIVATE_REPOSITORIES = {
     "IMPERIAL-Core-Private", "Codex--PRIVATE-", "HANTER-Private",
     "Nano-Core-Agents-Private", "Enterprise-IMPERIAL-Skills",
@@ -284,7 +323,7 @@ PRIVATE_REPOSITORIES = {
 }
 
 
-def validate_project_portfolio(site: Path, location: str) -> None:
+def validate_project_portfolio(site: Path, location: str, localized: bool=False) -> None:
     """Ensure structured metadata and visible HTML catalog the same public sources.
 
     The published pages are manually maintained. This gate catches drift but
@@ -303,13 +342,18 @@ def validate_project_portfolio(site: Path, location: str) -> None:
         graphs.extend(obj.get("@graph", [obj]) if isinstance(obj, dict) else obj)
     itemlists = [obj for obj in graphs if isinstance(obj, dict)
                  and obj.get("@type") == "ItemList"]
+    if localized:
+        itemlists = [obj["mainEntity"] for obj in graphs if isinstance(obj,dict)
+                     and obj.get("@type")=="CollectionPage" and isinstance(obj.get("mainEntity"),dict)
+                     and obj["mainEntity"].get("@type")=="ItemList"]
+    expected_projects = REFERENCE_PROJECTS if location == "reference/projects/index.html" else PUBLIC_PROJECTS
     demand(len(itemlists) == 1, "Expected one project ItemList: " + location)
     items = itemlists[0].get("itemListElement", [])
-    demand(itemlists[0].get("numberOfItems") == len(PUBLIC_PROJECTS)
-           and len(items) == len(PUBLIC_PROJECTS),
+    demand(itemlists[0].get("numberOfItems",len(items) if localized else None) == len(expected_projects)
+           and len(items) == len(expected_projects),
            "Public project count drift: " + location)
-    expected_links = {GITHUB_PROFILE + "/" + name for name in PUBLIC_PROJECTS}
-    actual = [it.get("url", "") for it in items]
+    expected_links = {GITHUB_PROFILE + "/" + name for name in expected_projects}
+    actual = [it.get("item",{}).get("url","") if localized else it.get("url", "") for it in items]
     demand(set(actual) == expected_links and len(actual) == len(set(actual)),
            "Project metadata missing/duplicate/foreign entry: " + location)
     demand([it.get("position") for it in items] ==
@@ -319,8 +363,8 @@ def validate_project_portfolio(site: Path, location: str) -> None:
         r'<a[^>]+href="(https://github[.]com/oromaskevic23-cmd/[A-Za-z0-9_.-]+)"',
         body,
     )}
-    demand(expected_links.issubset(displayed),
-           "Project is not visibly linked in HTML: " + location)
+    demand(expected_links == displayed,
+           "Visible project links do not match the exact approved inventory: " + location)
     demand(not any(GITHUB_PROFILE + "/" + private in body
                    for private in PRIVATE_REPOSITORIES),
            "Private repository leaked into crawlable catalog: " + location)
@@ -361,9 +405,9 @@ def audit(site: Path, prefix: str, expected_minimum: int):
         # The founder landing page is a separate SEO entrypoint, not the project
         # catalog itself. It must not advertise outdated counts or dead repo aliases.
         home_html = (site / "index.html").read_text(encoding="utf-8")
-        demand("23 public engineering projects" in home_html
-               and "20 public engineering projects" not in home_html,
-               "Founder homepage portfolio count does not match 23-project registry")
+        demand(f"{len(PUBLIC_PROJECTS)} public projects and references" in home_html
+               and not any(f"{n} public projects and references" in home_html for n in (20,23,35)),
+               "Founder homepage portfolio count does not match current registry")
         for obsolete in (
             "https://github.com/oromaskevic23-cmd/IMPERIAL-Core-Public",
             "https://github.com/oromaskevic23-cmd/HANTER\\\"",
